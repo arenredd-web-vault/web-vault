@@ -1,0 +1,45 @@
+[
+  {
+    "name": "portfolio-visual-archive-faruq",
+    "ok": true,
+    "bytes": 35222,
+    "frames": 18,
+    "secs": 6.9
+  },
+  {
+    "name": "app-aqua-os-lost-at-sea",
+    "ok": true,
+    "bytes": 173932,
+    "frames": 16,
+    "secs": 39.9
+  },
+  {
+    "name": "landing-mosey-interactive",
+    "ok": false,
+    "error": "Timeout after 65000ms (landing-mosey-interactive)"
+  },
+  {
+    "name": "landing-kasane-interactive",
+    "ok": false,
+    "error": "Timeout after 65000ms (landing-kasane-interactive)"
+  },
+  {
+    "name": "game-brasswater-foundry",
+    "ok": true,
+    "bytes": 101096,
+    "frames": 5,
+    "secs": 48.9
+  },
+  {
+    "name": "editorial-folvra-linen",
+    "ok": true,
+    "bytes": 47921,
+    "frames": 16,
+    "secs": 8
+  },
+  {
+    "name": "landing-tarnfield-linen",
+    "ok": false,
+    "error": "Only captured 0 frames"
+  }
+]

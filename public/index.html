@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArenRed Web Vault — 51 Curated Website Templates &amp; Live Previews</title>
+  <meta name="description" content="Explore 51 curated website templates, 3D portfolios, dashboards, and landing pages with smooth live video previews. Click any template to jump straight to its GitHub repository." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Ambient Hero Backdrop -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-glow ambient-glow-left"></div>
+    <div class="ambient-glow ambient-glow-right"></div>
+    <div class="ambient-glow ambient-glow-center"></div>
+  </div>
+
+  <!-- Top Organization Ribbon -->
+  <div class="top-ribbon" id="topRibbon">
+    <span class="ribbon-dot"></span>
+    <span><strong>ArenRed Web Vault</strong> · 51 live-recorded website templates · Click any card to open its GitHub repo</span>
+    <a class="ribbon-pill" href="https://github.com/arenredd-web-vault" target="_blank" rel="noopener noreferrer">Open Org</a>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="ArenRed Web Vault home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="vaultGrad" x1="0" y1="0" x2="28" y2="24" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#C084FC" />
+                <stop offset="0.55" stop-color="#818CF8" />
+                <stop offset="1" stop-color="#F5B7A5" />
+              </linearGradient>
+            </defs>
+            <path d="M2 19L6.8 5L11.8 14.8L16.2 5L21 15.2L26 5" stroke="url(#vaultGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">arenred<span class="brand-dot">.vault</span></span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <button class="nav-dropdown-btn" id="exploreBtn" type="button">
+          Explore
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+      </nav>
+
+      <div class="search-wrap" role="search">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+        </svg>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search 51 templates, stacks, themes..."
+          autocomplete="off"
+          aria-label="Search templates"
+        />
+        <kbd class="search-kbd" id="searchKbd">/</kbd>
+      </div>
+
+      <div class="header-actions">
+        <a class="btn-ghost" href="https://github.com/arenredd-web-vault" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn-cta" href="#vault-grid">Browse 51</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="hero-line">UNLOCK <em class="hero-serif">YOUR</em> WEB</span>
+          <span class="hero-line">DESIGN <span class="hero-gradient">VAULT</span></span>
+        </h1>
+        <p class="hero-subtitle">
+          Discover and explore 51 curated website templates, 3D portfolios, dashboards, and animations — recorded live and linked to source.
+        </p>
+        <div class="hero-actions">
+          <a class="hero-pill-btn" href="#vault-grid">
+            Explore Vault <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Toolbar -->
+    <section class="vault-section" id="vault-grid">
+      <div class="toolbar">
+        <div class="segmented" role="tablist" aria-label="Sort templates">
+          <button class="seg-btn active" data-sort="featured" role="tab" aria-selected="true" type="button">Featured</button>
+          <button class="seg-btn" data-sort="alpha" role="tab" aria-selected="false" type="button">A–Z</button>
+          <button class="seg-btn" data-sort="all" role="tab" aria-selected="false" type="button">Recent</button>
+        </div>
+
+        <div class="category-select-wrap">
+          <button class="cat-dropdown-btn" id="allCatBtn" type="button" aria-expanded="false">
+            <span id="allCatLabel">All</span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+        </div>
+
+        <div class="chips-scroller-wrap">
+          <div class="chips-scroller" id="categoryChips" role="list"></div>
+          <button class="scroll-next-btn" id="scrollChipsRight" type="button" aria-label="Scroll categories right">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="results-meta">
+        <span id="resultsCount">Loading 51 templates…</span>
+        <button class="clear-filters-btn" id="clearFiltersBtn" type="button" hidden>Clear filters</button>
+      </div>
+
+      <!-- Cards Grid -->
+      <div class="cards-grid" id="cardsGrid" aria-live="polite"></div>
+
+      <!-- Empty State -->
+      <div class="empty-state" id="emptyState" hidden>
+        <p class="empty-title">No templates match your search</p>
+        <p class="empty-desc">Try searching for <code>3D</code>, <code>cybersec</code>, <code>framer</code>, <code>react</code>, or <code>terminal</code>.</p>
+        <button class="hero-pill-btn empty-reset" id="emptyResetBtn" type="button">Reset filters</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="brand-text">arenred<span class="brand-dot">.vault</span></span>
+        <span class="footer-sep">·</span>
+        <span class="footer-note">Curated template library for ArenRed Web Vault</span>
+      </div>
+      <div class="footer-right">
+        <a href="https://github.com/arenredd-web-vault" target="_blank" rel="noopener noreferrer">github.com/arenredd-web-vault ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./catalog.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
