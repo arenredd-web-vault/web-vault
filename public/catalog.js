@@ -120,7 +120,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -95,
     "repoUrl": "https://github.com/arenredd-web-vault/form-gridwork",
-    "description": "Gridwork structured modern form design template (single-file HTML/CSS/JS)."
+    "description": "Gridwork structured modern form design template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-gridwork/"
   },
   {
     "name": "form-greetly",
@@ -133,7 +134,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -94,
     "repoUrl": "https://github.com/arenredd-web-vault/form-greetly",
-    "description": "Greetly friendly onboarding & application form design template (single-file HTML/CSS/JS)."
+    "description": "Greetly friendly onboarding & application form design template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/"
   },
   {
     "name": "form-keylight",
@@ -146,7 +148,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -93,
     "repoUrl": "https://github.com/arenredd-web-vault/form-keylight",
-    "description": "Keylight luminous dark-accent form design template (single-file HTML/CSS/JS)."
+    "description": "Keylight luminous dark-accent form design template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/"
   },
   {
     "name": "form-mainframe",
@@ -927,7 +930,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 100,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/vermilion",
-    "description": "Vermilion template (webgl, scroll, gsap, experience, dark) \u2014 inside templates-pack-01."
+    "description": "Vermilion template (webgl, scroll, gsap, experience, dark) \u2014 inside templates-pack-01.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-01/vermilion/"
   },
   {
     "name": "tmpl-relic",
@@ -945,7 +949,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 101,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/relic",
-    "description": "Relic template (webgl, engraving, dark, tattoo, scroll) \u2014 inside templates-pack-01."
+    "description": "Relic template (webgl, engraving, dark, tattoo, scroll) \u2014 inside templates-pack-01.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-01/relic/"
   },
   {
     "name": "tmpl-starmind",
@@ -963,7 +968,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 102,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/starmind",
-    "description": "Starmind template (image, space, dark, research, particles) \u2014 inside templates-pack-01."
+    "description": "Starmind template (image, space, dark, research, particles) \u2014 inside templates-pack-01.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-01/starmind/"
   },
   {
     "name": "tmpl-sentinel",
@@ -981,7 +987,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 103,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/sentinel",
-    "description": "Sentinel template (image, depth, gaming, cinematic, launch) \u2014 inside templates-pack-01."
+    "description": "Sentinel template (image, depth, gaming, cinematic, launch) \u2014 inside templates-pack-01.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-01/sentinel/"
   },
   {
     "name": "tmpl-savanna",
@@ -999,7 +1006,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 104,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/savanna",
-    "description": "Savanna template (image, depth, travel, booking, illustration) \u2014 inside templates-pack-01."
+    "description": "Savanna template (image, depth, travel, booking, illustration) \u2014 inside templates-pack-01.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-01/savanna/"
   },
   {
     "name": "tmpl-signal",
@@ -1017,7 +1025,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 105,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/signal",
-    "description": "Signal template (webgl, glitch, ai, dark, code) \u2014 inside templates-pack-01."
+    "description": "Signal template (webgl, glitch, ai, dark, code) \u2014 inside templates-pack-01.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-01/signal/"
   },
   {
     "name": "tmpl-fold",
@@ -1035,7 +1044,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 106,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/fold",
-    "description": "Fold template (webgl, gradient, light, agency, design) \u2014 inside templates-pack-01."
+    "description": "Fold template (webgl, gradient, light, agency, design) \u2014 inside templates-pack-01.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-01/fold/"
   },
   {
     "name": "tmpl-furnace",
@@ -1053,7 +1063,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 107,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/furnace",
-    "description": "Furnace template (webgl, fire, glass, wellness, dark) \u2014 inside templates-pack-01."
+    "description": "Furnace template (webgl, fire, glass, wellness, dark) \u2014 inside templates-pack-01.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-01/furnace/"
   },
   {
     "name": "tmpl-currents",
@@ -1071,7 +1082,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 108,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/currents",
-    "description": "Currents template (webgl, 3d, raymarch, music, dark) \u2014 inside templates-pack-01."
+    "description": "Currents template (webgl, 3d, raymarch, music, dark) \u2014 inside templates-pack-01.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-01/currents/"
   },
   {
     "name": "tmpl-ashborne",
@@ -1089,7 +1101,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 109,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/ashborne",
-    "description": "Ashborne template (webgl, scroll, gsap, experience, video) \u2014 inside templates-pack-01."
+    "description": "Ashborne template (webgl, scroll, gsap, experience, video) \u2014 inside templates-pack-01.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-01/ashborne/"
   },
   {
     "name": "tmpl-ronin",
@@ -1107,7 +1120,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 110,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/ronin",
-    "description": "Ronin template (image, illustration, comic, bold, blue) \u2014 inside templates-pack-02."
+    "description": "Ronin template (image, illustration, comic, bold, blue) \u2014 inside templates-pack-02.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-02/ronin/"
   },
   {
     "name": "tmpl-respite",
@@ -1125,7 +1139,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 111,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/respite",
-    "description": "Respite template (image, card, light, wellness, illustration) \u2014 inside templates-pack-02."
+    "description": "Respite template (image, card, light, wellness, illustration) \u2014 inside templates-pack-02.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-02/respite/"
   },
   {
     "name": "tmpl-vapor",
@@ -1143,7 +1158,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 112,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/vapor",
-    "description": "Vapor template (ascii, simulation, interactive, dark, wellness) \u2014 inside templates-pack-02."
+    "description": "Vapor template (ascii, simulation, interactive, dark, wellness) \u2014 inside templates-pack-02.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-02/vapor/"
   },
   {
     "name": "tmpl-orbit-ascii",
@@ -1161,7 +1177,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 113,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/orbit-ascii",
-    "description": "Orbit ASCII template (ascii, 3d, devtool, dark, space) \u2014 inside templates-pack-02."
+    "description": "Orbit ASCII template (ascii, 3d, devtool, dark, space) \u2014 inside templates-pack-02.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-02/orbit-ascii/"
   },
   {
     "name": "tmpl-halftone",
@@ -1179,7 +1196,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 114,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/halftone",
-    "description": "Halftone template (ascii, halftone, print, light, editorial) \u2014 inside templates-pack-02."
+    "description": "Halftone template (ascii, halftone, print, light, editorial) \u2014 inside templates-pack-02.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-02/halftone/"
   },
   {
     "name": "tmpl-cloudline",
@@ -1197,7 +1215,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 115,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/cloudline",
-    "description": "Cloudline template (webgl, 3d, raymarch, clouds, light) \u2014 inside templates-pack-02."
+    "description": "Cloudline template (webgl, 3d, raymarch, clouds, light) \u2014 inside templates-pack-02.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-02/cloudline/"
   },
   {
     "name": "tmpl-seascape",
@@ -1215,7 +1234,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 116,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/seascape",
-    "description": "Seascape template (webgl, 3d, raymarch, ocean, light) \u2014 inside templates-pack-02."
+    "description": "Seascape template (webgl, 3d, raymarch, ocean, light) \u2014 inside templates-pack-02.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-02/seascape/"
   },
   {
     "name": "tmpl-event-horizon",
@@ -1233,7 +1253,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 117,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/event-horizon",
-    "description": "Event Horizon template (webgl, 3d, raymarch, space, dark) \u2014 inside templates-pack-02."
+    "description": "Event Horizon template (webgl, 3d, raymarch, space, dark) \u2014 inside templates-pack-02.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-02/event-horizon/"
   },
   {
     "name": "tmpl-prism-glass",
@@ -1251,7 +1272,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 118,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/prism-glass",
-    "description": "Prism Glass template (webgl, 3d, raymarch, glass, light) \u2014 inside templates-pack-02."
+    "description": "Prism Glass template (webgl, 3d, raymarch, glass, light) \u2014 inside templates-pack-02.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-02/prism-glass/"
   },
   {
     "name": "tmpl-orbit-globe",
@@ -1269,7 +1291,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 119,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/orbit-globe",
-    "description": "Orbit template (webgl, 3d, globe, fintech, dark) \u2014 inside templates-pack-02."
+    "description": "Orbit template (webgl, 3d, globe, fintech, dark) \u2014 inside templates-pack-02.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-02/orbit-globe/"
   },
   {
     "name": "tmpl-mercury",
@@ -1287,7 +1310,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 120,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/mercury",
-    "description": "Mercury template (webgl, 3d, raymarch, ai, dark) \u2014 inside templates-pack-03."
+    "description": "Mercury template (webgl, 3d, raymarch, ai, dark) \u2014 inside templates-pack-03.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-03/mercury/"
   },
   {
     "name": "tmpl-ash-king",
@@ -1305,7 +1329,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 121,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/ash-king",
-    "description": "Ash King template (image, depth, dark, chess, storm) \u2014 inside templates-pack-03."
+    "description": "Ash King template (image, depth, dark, chess, storm) \u2014 inside templates-pack-03.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-03/ash-king/"
   },
   {
     "name": "tmpl-pixel-sword",
@@ -1323,7 +1348,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 122,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/pixel-sword",
-    "description": "Pixel Sword template (image, pixel, gaming, hackathon, jam) \u2014 inside templates-pack-03."
+    "description": "Pixel Sword template (image, pixel, gaming, hackathon, jam) \u2014 inside templates-pack-03.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-03/pixel-sword/"
   },
   {
     "name": "tmpl-smoke-dragon",
@@ -1341,7 +1367,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 123,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/smoke-dragon",
-    "description": "Smoke Dragon template (image, rig, smoke, light, ai) \u2014 inside templates-pack-03."
+    "description": "Smoke Dragon template (image, rig, smoke, light, ai) \u2014 inside templates-pack-03.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-03/smoke-dragon/"
   },
   {
     "name": "tmpl-ink-dragon",
@@ -1359,7 +1386,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 124,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/ink-dragon",
-    "description": "Ink Dragon template (image, rig, ink, light, tattoo) \u2014 inside templates-pack-03."
+    "description": "Ink Dragon template (image, rig, ink, light, tattoo) \u2014 inside templates-pack-03.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-03/ink-dragon/"
   },
   {
     "name": "tmpl-desert-dragon",
@@ -1377,7 +1405,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 125,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/desert-dragon",
-    "description": "Desert Dragon template (image, rig, fantasy, gaming, cinematic) \u2014 inside templates-pack-03."
+    "description": "Desert Dragon template (image, rig, fantasy, gaming, cinematic) \u2014 inside templates-pack-03.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-03/desert-dragon/"
   },
   {
     "name": "tmpl-red-dragon",
@@ -1395,7 +1424,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 126,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/red-dragon",
-    "description": "Red Dragon template (image, depth, fantasy, book, fire) \u2014 inside templates-pack-03."
+    "description": "Red Dragon template (image, depth, fantasy, book, fire) \u2014 inside templates-pack-03.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-03/red-dragon/"
   },
   {
     "name": "tmpl-ruins",
@@ -1413,7 +1443,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 127,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/ruins",
-    "description": "Ruins template (image, depth, fantasy, gaming, cinematic) \u2014 inside templates-pack-03."
+    "description": "Ruins template (image, depth, fantasy, gaming, cinematic) \u2014 inside templates-pack-03.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-03/ruins/"
   },
   {
     "name": "tmpl-glitch",
@@ -1431,7 +1462,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 128,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/glitch",
-    "description": "Glitch template (image, art, exhibition, glitch, poster) \u2014 inside templates-pack-03."
+    "description": "Glitch template (image, art, exhibition, glitch, poster) \u2014 inside templates-pack-03.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-03/glitch/"
   },
   {
     "name": "tmpl-ukiyo",
@@ -1449,7 +1481,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 129,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/ukiyo",
-    "description": "Ukiyo template (image, water, restaurant, japan, minimal) \u2014 inside templates-pack-03."
+    "description": "Ukiyo template (image, water, restaurant, japan, minimal) \u2014 inside templates-pack-03.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-03/ukiyo/"
   },
   {
     "name": "tmpl-pocket",
@@ -1467,7 +1500,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 130,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/pocket",
-    "description": "Pocket template (image, depth, product, ecommerce, retro) \u2014 inside templates-pack-04."
+    "description": "Pocket template (image, depth, product, ecommerce, retro) \u2014 inside templates-pack-04.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-04/pocket/"
   },
   {
     "name": "tmpl-meadow",
@@ -1485,7 +1519,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 131,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/meadow",
-    "description": "Meadow template (image, depth, gaming, cozy, pixel) \u2014 inside templates-pack-04."
+    "description": "Meadow template (image, depth, gaming, cozy, pixel) \u2014 inside templates-pack-04.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-04/meadow/"
   },
   {
     "name": "tmpl-grotto",
@@ -1503,7 +1538,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 132,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/grotto",
-    "description": "Grotto template (image, depth, water, wellness, focus) \u2014 inside templates-pack-04."
+    "description": "Grotto template (image, depth, water, wellness, focus) \u2014 inside templates-pack-04.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-04/grotto/"
   },
   {
     "name": "tmpl-stipple",
@@ -1521,7 +1557,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 133,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/stipple",
-    "description": "Stipple template (image, dither, creative, code, art) \u2014 inside templates-pack-04."
+    "description": "Stipple template (image, dither, creative, code, art) \u2014 inside templates-pack-04.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-04/stipple/"
   },
   {
     "name": "tmpl-aurora",
@@ -1539,7 +1576,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 134,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/aurora",
-    "description": "Aurora template (image, depth, travel, night, luxury) \u2014 inside templates-pack-04."
+    "description": "Aurora template (image, depth, travel, night, luxury) \u2014 inside templates-pack-04.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-04/aurora/"
   },
   {
     "name": "tmpl-sunset-ridge",
@@ -1557,7 +1595,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 135,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/sunset-ridge",
-    "description": "Sunset Ridge template (image, depth, gaming, cinematic, dark) \u2014 inside templates-pack-04."
+    "description": "Sunset Ridge template (image, depth, gaming, cinematic, dark) \u2014 inside templates-pack-04.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-04/sunset-ridge/"
   },
   {
     "name": "tmpl-twilight",
@@ -1575,7 +1614,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 136,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/twilight",
-    "description": "Twilight template (image, sky, wedding, event, serif) \u2014 inside templates-pack-04."
+    "description": "Twilight template (image, sky, wedding, event, serif) \u2014 inside templates-pack-04.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-04/twilight/"
   },
   {
     "name": "tmpl-evergreen",
@@ -1593,7 +1633,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 137,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/evergreen",
-    "description": "Evergreen template (image, depth, nature, nonprofit, climate) \u2014 inside templates-pack-04."
+    "description": "Evergreen template (image, depth, nature, nonprofit, climate) \u2014 inside templates-pack-04.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-04/evergreen/"
   },
   {
     "name": "tmpl-riptide",
@@ -1611,7 +1652,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 138,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/riptide",
-    "description": "Riptide template (image, grain, security, dark, saas) \u2014 inside templates-pack-04."
+    "description": "Riptide template (image, grain, security, dark, saas) \u2014 inside templates-pack-04.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-04/riptide/"
   },
   {
     "name": "tmpl-sandstorm",
@@ -1629,7 +1671,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 139,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/sandstorm",
-    "description": "Sandstorm template (image, flow, fashion, ecommerce, light) \u2014 inside templates-pack-04."
+    "description": "Sandstorm template (image, flow, fashion, ecommerce, light) \u2014 inside templates-pack-04.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-04/sandstorm/"
   },
   {
     "name": "tmpl-tidewave",
@@ -1647,7 +1690,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 140,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/tidewave",
-    "description": "Tidewave template (image, depth, saas, dashboard, colorful) \u2014 inside templates-pack-05."
+    "description": "Tidewave template (image, depth, saas, dashboard, colorful) \u2014 inside templates-pack-05.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-05/tidewave/"
   },
   {
     "name": "tmpl-static",
@@ -1665,7 +1709,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 141,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/static",
-    "description": "Static template (image, grain, podcast, audio, bold) \u2014 inside templates-pack-05."
+    "description": "Static template (image, grain, podcast, audio, bold) \u2014 inside templates-pack-05.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-05/static/"
   },
   {
     "name": "tmpl-fuji",
@@ -1683,7 +1728,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 142,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/fuji",
-    "description": "Fuji template (image, landscape, japan, education, app) \u2014 inside templates-pack-05."
+    "description": "Fuji template (image, landscape, japan, education, app) \u2014 inside templates-pack-05.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-05/fuji/"
   },
   {
     "name": "tmpl-canyon-blue",
@@ -1701,7 +1747,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 143,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/canyon-blue",
-    "description": "Canyon Blue template (image, depth, auth, signup, saas) \u2014 inside templates-pack-05."
+    "description": "Canyon Blue template (image, depth, auth, signup, saas) \u2014 inside templates-pack-05.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-05/canyon-blue/"
   },
   {
     "name": "tmpl-canyon-magenta",
@@ -1719,7 +1766,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 144,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/canyon-magenta",
-    "description": "Canyon Magenta template (image, depth, ai, chat, app) \u2014 inside templates-pack-05."
+    "description": "Canyon Magenta template (image, depth, ai, chat, app) \u2014 inside templates-pack-05.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-05/canyon-magenta/"
   },
   {
     "name": "tmpl-canyon-violet",
@@ -1737,7 +1785,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 145,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/canyon-violet",
-    "description": "Canyon Violet template (image, depth, mac, app, productivity) \u2014 inside templates-pack-05."
+    "description": "Canyon Violet template (image, depth, mac, app, productivity) \u2014 inside templates-pack-05.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-05/canyon-violet/"
   },
   {
     "name": "tmpl-thermal",
@@ -1755,7 +1804,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 146,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/thermal",
-    "description": "Thermal template (image, gradient, devtool, infra, bold) \u2014 inside templates-pack-05."
+    "description": "Thermal template (image, gradient, devtool, infra, bold) \u2014 inside templates-pack-05.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-05/thermal/"
   },
   {
     "name": "tmpl-spectrum",
@@ -1773,7 +1823,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 147,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/spectrum",
-    "description": "Spectrum template (image, gradient, newsletter, editorial, serif) \u2014 inside templates-pack-05."
+    "description": "Spectrum template (image, gradient, newsletter, editorial, serif) \u2014 inside templates-pack-05.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-05/spectrum/"
   },
   {
     "name": "tmpl-stratosphere",
@@ -1791,7 +1842,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 148,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/stratosphere",
-    "description": "Stratosphere template (image, sky, space, launch, countdown) \u2014 inside templates-pack-05."
+    "description": "Stratosphere template (image, sky, space, launch, countdown) \u2014 inside templates-pack-05.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-05/stratosphere/"
   },
   {
     "name": "tmpl-silk",
@@ -1809,7 +1861,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 149,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/silk",
-    "description": "Silk template (image, depth, light, product, keynote) \u2014 inside templates-pack-05."
+    "description": "Silk template (image, depth, light, product, keynote) \u2014 inside templates-pack-05.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-05/silk/"
   },
   {
     "name": "tmpl-redwood",
@@ -1827,7 +1880,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 150,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/redwood",
-    "description": "Redwood template (image, depth, nature, travel, booking) \u2014 inside templates-pack-06."
+    "description": "Redwood template (image, depth, nature, travel, booking) \u2014 inside templates-pack-06.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-06/redwood/"
   },
   {
     "name": "tmpl-reed-flame",
@@ -1845,7 +1899,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 151,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/reed-flame",
-    "description": "Reed Flame template (image, glass, gaming, launch, bold) \u2014 inside templates-pack-06."
+    "description": "Reed Flame template (image, glass, gaming, launch, bold) \u2014 inside templates-pack-06.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-06/reed-flame/"
   },
   {
     "name": "tmpl-reed-spectrum",
@@ -1863,7 +1918,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 152,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/reed-spectrum",
-    "description": "Reed Spectrum template (image, glass, app, fintech, mobile) \u2014 inside templates-pack-06."
+    "description": "Reed Spectrum template (image, glass, app, fintech, mobile) \u2014 inside templates-pack-06.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-06/reed-spectrum/"
   },
   {
     "name": "tmpl-reed-ember",
@@ -1881,7 +1937,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 153,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/reed-ember",
-    "description": "Reed Ember template (image, glass, studio, film, dark) \u2014 inside templates-pack-06."
+    "description": "Reed Ember template (image, glass, studio, film, dark) \u2014 inside templates-pack-06.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-06/reed-ember/"
   },
   {
     "name": "tmpl-reed-crimson",
@@ -1899,7 +1956,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 154,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/reed-crimson",
-    "description": "Reed Crimson template (image, glass, music, album, dark) \u2014 inside templates-pack-06."
+    "description": "Reed Crimson template (image, glass, music, album, dark) \u2014 inside templates-pack-06.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-06/reed-crimson/"
   },
   {
     "name": "tmpl-reed-rose",
@@ -1917,7 +1975,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 155,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/reed-rose",
-    "description": "Reed Rose template (webgl, glass, pastel, design, saas) \u2014 inside templates-pack-06."
+    "description": "Reed Rose template (webgl, glass, pastel, design, saas) \u2014 inside templates-pack-06.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-06/reed-rose/"
   },
   {
     "name": "tmpl-fluted",
@@ -1935,7 +1994,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 156,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/fluted",
-    "description": "Fluted template (webgl, glass, refraction, interactive, privacy) \u2014 inside templates-pack-06."
+    "description": "Fluted template (webgl, glass, refraction, interactive, privacy) \u2014 inside templates-pack-06.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-06/fluted/"
   },
   {
     "name": "tmpl-beam",
@@ -1953,7 +2013,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 157,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/beam",
-    "description": "Beam template (webgl, dark, red, minimal, product) \u2014 inside templates-pack-06."
+    "description": "Beam template (webgl, dark, red, minimal, product) \u2014 inside templates-pack-06.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-06/beam/"
   },
   {
     "name": "tmpl-solstice",
@@ -1971,7 +2032,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 158,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/solstice",
-    "description": "Solstice template (webgl, cinematic, film, game, launch) \u2014 inside templates-pack-06."
+    "description": "Solstice template (webgl, cinematic, film, game, launch) \u2014 inside templates-pack-06.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-06/solstice/"
   },
   {
     "name": "tmpl-aura",
@@ -1989,7 +2051,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 159,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/aura",
-    "description": "Aura template (webgl, orb, light, app, wellness) \u2014 inside templates-pack-06."
+    "description": "Aura template (webgl, orb, light, app, wellness) \u2014 inside templates-pack-06.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-06/aura/"
   },
   {
     "name": "tmpl-dusk",
@@ -2007,7 +2070,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 160,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/dusk",
-    "description": "Dusk template (webgl, gradient, portfolio, serif, personal) \u2014 inside templates-pack-07."
+    "description": "Dusk template (webgl, gradient, portfolio, serif, personal) \u2014 inside templates-pack-07.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-07/dusk/"
   },
   {
     "name": "tmpl-abyss",
@@ -2025,7 +2089,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 161,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/abyss",
-    "description": "Abyss template (webgl, water, dark, data, saas) \u2014 inside templates-pack-07."
+    "description": "Abyss template (webgl, water, dark, data, saas) \u2014 inside templates-pack-07.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-07/abyss/"
   },
   {
     "name": "tmpl-daybreak",
@@ -2043,7 +2108,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 162,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/daybreak",
-    "description": "Daybreak template (webgl, glow, waitlist, coming-soon, dark) \u2014 inside templates-pack-07."
+    "description": "Daybreak template (webgl, glow, waitlist, coming-soon, dark) \u2014 inside templates-pack-07.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-07/daybreak/"
   },
   {
     "name": "tmpl-nimbus",
@@ -2061,7 +2127,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 163,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/nimbus",
-    "description": "Nimbus template (webgl, clouds, devtool, serif, dark) \u2014 inside templates-pack-07."
+    "description": "Nimbus template (webgl, clouds, devtool, serif, dark) \u2014 inside templates-pack-07.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-07/nimbus/"
   },
   {
     "name": "tmpl-prism",
@@ -2079,7 +2146,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 164,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/prism",
-    "description": "Prism template (webgl, gradient, neon, agency, bold) \u2014 inside templates-pack-07."
+    "description": "Prism template (webgl, gradient, neon, agency, bold) \u2014 inside templates-pack-07.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-07/prism/"
   },
   {
     "name": "tmpl-bokeh",
@@ -2097,7 +2165,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 165,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/bokeh",
-    "description": "Bokeh template (webgl, dark, ai, prompt, glass) \u2014 inside templates-pack-07."
+    "description": "Bokeh template (webgl, dark, ai, prompt, glass) \u2014 inside templates-pack-07.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-07/bokeh/"
   },
   {
     "name": "tmpl-ember",
@@ -2115,7 +2184,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 166,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/ember",
-    "description": "Ember template (webgl, gradient, event, hackathon, bold) \u2014 inside templates-pack-07."
+    "description": "Ember template (webgl, gradient, event, hackathon, bold) \u2014 inside templates-pack-07.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-07/ember/"
   },
   {
     "name": "tmpl-eclipse",
@@ -2133,7 +2203,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 167,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/eclipse",
-    "description": "Eclipse template (webgl, gradient, grain, editorial, light) \u2014 inside templates-pack-07."
+    "description": "Eclipse template (webgl, gradient, grain, editorial, light) \u2014 inside templates-pack-07.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-07/eclipse/"
   },
   {
     "name": "tmpl-ultraviolet",
@@ -2151,7 +2222,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 168,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/ultraviolet",
-    "description": "Ultraviolet template (webgl, gradient, grain, dark, ai) \u2014 inside templates-pack-07."
+    "description": "Ultraviolet template (webgl, gradient, grain, dark, ai) \u2014 inside templates-pack-07.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-07/ultraviolet/"
   },
   {
     "name": "tmpl-aurora-horizon",
@@ -2168,6 +2240,7 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 169,
     "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/aurora-horizon",
-    "description": "Aurora Horizon template (webgl, gradient, dark, saas) \u2014 inside templates-pack-07."
+    "description": "Aurora Horizon template (webgl, gradient, dark, saas) \u2014 inside templates-pack-07.",
+    "liveUrl": "https://virumandi108.github.io/templates-pack-07/aurora-horizon/"
   }
 ];

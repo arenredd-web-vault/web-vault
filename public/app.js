@@ -121,6 +121,9 @@
           : '';
         const previewSrc = `./previews/${encodeURIComponent(item.name)}.mp4`;
         const posterSrc = `./posters/${encodeURIComponent(item.name)}.jpg`;
+        const liveBtn = item.liveUrl
+          ? `<button class="card-live-pill" type="button" data-live="${escapeHtml(item.liveUrl)}" aria-label="Open live demo of ${escapeHtml(item.title)}">Live ↗</button>`
+          : '';
         return `
           <a
             class="card"
@@ -143,7 +146,7 @@
               ></video>
               ${badge}
               <span class="card-play-dot" aria-hidden="true"></span>
-              <span class="card-hover-pill">Open Repo ↗</span>
+              <span class="card-actions-row">${liveBtn}<span class="card-hover-pill">Repo ↗</span></span>
             </div>
             <div class="card-meta">
               <span class="card-title">${escapeHtml(item.title)}</span>
@@ -240,6 +243,16 @@
     card.classList.remove('is-playing');
     if (activeVideo === video) activeVideo = null;
   }
+
+  gridEl.addEventListener('click', (e) => {
+    const liveBtn = e.target.closest('.card-live-pill');
+    if (liveBtn) {
+      e.preventDefault();
+      e.stopPropagation();
+      const url = liveBtn.getAttribute('data-live');
+      if (url) window.open(url, '_blank', 'noopener,noreferrer');
+    }
+  });
 
   gridEl.addEventListener('pointerenter', (e) => {
     const card = e.target.closest('.card');

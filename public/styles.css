@@ -628,28 +628,49 @@ button {
   font-size: 12px;
 }
 
-.card-hover-pill {
+.card-actions-row {
   position: absolute;
   right: 10px;
   bottom: 10px;
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 6px 12px;
-  border-radius: var(--radius-pill);
-  background: rgba(10, 10, 14, 0.82);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  backdrop-filter: blur(10px);
-  color: #fff;
-  font-size: 12px;
-  font-weight: 600;
+  gap: 6px;
   opacity: 0;
   transform: translateY(6px);
   transition: opacity 180ms ease, transform 180ms ease;
 }
 
-.card:hover .card-hover-pill,
-.card:focus-visible .card-hover-pill {
+.card-hover-pill,
+.card-live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+}
+
+.card-hover-pill {
+  background: rgba(10, 10, 14, 0.82);
+  color: #fff;
+}
+
+.card-live-pill {
+  background: rgba(167, 139, 250, 0.9);
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #0b0b10;
+  cursor: pointer;
+}
+
+.card-live-pill:hover {
+  background: #c4b5fd;
+}
+
+.card:hover .card-actions-row,
+.card:focus-visible .card-actions-row {
   opacity: 1;
   transform: translateY(0);
 }
