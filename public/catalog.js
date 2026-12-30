@@ -882,5 +882,1264 @@ window.VAULT_TEMPLATES = [
     "order": 41,
     "repoUrl": "https://github.com/arenredd-web-vault/agency-ai-design-atalier",
     "description": "Agency landing template for Atalier/Atelier AI design team (Framer static export)."
+  },
+  {
+    "name": "tmpl-vermilion",
+    "title": "Vermilion",
+    "category": "Scroll Animation",
+    "tags": [
+      "webgl",
+      "scroll",
+      "gsap",
+      "experience",
+      "dark",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Scroll \u00b7 Gsap",
+    "featured": true,
+    "order": 100,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/vermilion",
+    "description": "Vermilion template (webgl, scroll, gsap, experience, dark) \u2014 inside templates-pack-01."
+  },
+  {
+    "name": "tmpl-relic",
+    "title": "Relic",
+    "category": "Scroll Animation",
+    "tags": [
+      "webgl",
+      "engraving",
+      "dark",
+      "tattoo",
+      "scroll",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Engraving \u00b7 Dark",
+    "featured": true,
+    "order": 101,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/relic",
+    "description": "Relic template (webgl, engraving, dark, tattoo, scroll) \u2014 inside templates-pack-01."
+  },
+  {
+    "name": "tmpl-starmind",
+    "title": "Starmind",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "space",
+      "dark",
+      "research",
+      "particles",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Space \u00b7 Dark",
+    "featured": true,
+    "order": 102,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/starmind",
+    "description": "Starmind template (image, space, dark, research, particles) \u2014 inside templates-pack-01."
+  },
+  {
+    "name": "tmpl-sentinel",
+    "title": "Sentinel",
+    "category": "Games & Apps",
+    "tags": [
+      "image",
+      "depth",
+      "gaming",
+      "cinematic",
+      "launch",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Gaming",
+    "featured": true,
+    "order": 103,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/sentinel",
+    "description": "Sentinel template (image, depth, gaming, cinematic, launch) \u2014 inside templates-pack-01."
+  },
+  {
+    "name": "tmpl-savanna",
+    "title": "Savanna",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "depth",
+      "travel",
+      "booking",
+      "illustration",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Travel",
+    "featured": true,
+    "order": 104,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/savanna",
+    "description": "Savanna template (image, depth, travel, booking, illustration) \u2014 inside templates-pack-01."
+  },
+  {
+    "name": "tmpl-signal",
+    "title": "Signal",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "webgl",
+      "glitch",
+      "ai",
+      "dark",
+      "code",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Glitch \u00b7 AI",
+    "featured": true,
+    "order": 105,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/signal",
+    "description": "Signal template (webgl, glitch, ai, dark, code) \u2014 inside templates-pack-01."
+  },
+  {
+    "name": "tmpl-fold",
+    "title": "Fold",
+    "category": "Minimal",
+    "tags": [
+      "webgl",
+      "gradient",
+      "light",
+      "agency",
+      "design",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Gradient \u00b7 Light",
+    "featured": true,
+    "order": 106,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/fold",
+    "description": "Fold template (webgl, gradient, light, agency, design) \u2014 inside templates-pack-01."
+  },
+  {
+    "name": "tmpl-furnace",
+    "title": "Furnace",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "webgl",
+      "fire",
+      "glass",
+      "wellness",
+      "dark",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Fire \u00b7 Glass",
+    "featured": true,
+    "order": 107,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/furnace",
+    "description": "Furnace template (webgl, fire, glass, wellness, dark) \u2014 inside templates-pack-01."
+  },
+  {
+    "name": "tmpl-currents",
+    "title": "Currents",
+    "category": "3D & Interactive",
+    "tags": [
+      "webgl",
+      "3d",
+      "raymarch",
+      "music",
+      "dark",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 3D \u00b7 Raymarch",
+    "featured": true,
+    "order": 108,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/currents",
+    "description": "Currents template (webgl, 3d, raymarch, music, dark) \u2014 inside templates-pack-01."
+  },
+  {
+    "name": "tmpl-ashborne",
+    "title": "Ashborne",
+    "category": "Scroll Animation",
+    "tags": [
+      "webgl",
+      "scroll",
+      "gsap",
+      "experience",
+      "video",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Scroll \u00b7 Gsap",
+    "featured": true,
+    "order": 109,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-01/tree/main/ashborne",
+    "description": "Ashborne template (webgl, scroll, gsap, experience, video) \u2014 inside templates-pack-01."
+  },
+  {
+    "name": "tmpl-ronin",
+    "title": "Ronin",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "illustration",
+      "comic",
+      "bold",
+      "blue",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Illustration \u00b7 Comic",
+    "featured": true,
+    "order": 110,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/ronin",
+    "description": "Ronin template (image, illustration, comic, bold, blue) \u2014 inside templates-pack-02."
+  },
+  {
+    "name": "tmpl-respite",
+    "title": "Respite",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "card",
+      "light",
+      "wellness",
+      "illustration",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Card \u00b7 Light",
+    "featured": true,
+    "order": 111,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/respite",
+    "description": "Respite template (image, card, light, wellness, illustration) \u2014 inside templates-pack-02."
+  },
+  {
+    "name": "tmpl-vapor",
+    "title": "Vapor",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "ascii",
+      "simulation",
+      "interactive",
+      "dark",
+      "wellness",
+      "Shaders & WebGL"
+    ],
+    "stack": "Ascii \u00b7 Simulation \u00b7 Interactive",
+    "featured": true,
+    "order": 112,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/vapor",
+    "description": "Vapor template (ascii, simulation, interactive, dark, wellness) \u2014 inside templates-pack-02."
+  },
+  {
+    "name": "tmpl-orbit-ascii",
+    "title": "Orbit ASCII",
+    "category": "3D & Interactive",
+    "tags": [
+      "ascii",
+      "3d",
+      "devtool",
+      "dark",
+      "space",
+      "Shaders & WebGL"
+    ],
+    "stack": "Ascii \u00b7 3D \u00b7 Devtool",
+    "featured": true,
+    "order": 113,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/orbit-ascii",
+    "description": "Orbit ASCII template (ascii, 3d, devtool, dark, space) \u2014 inside templates-pack-02."
+  },
+  {
+    "name": "tmpl-halftone",
+    "title": "Halftone",
+    "category": "Minimal",
+    "tags": [
+      "ascii",
+      "halftone",
+      "print",
+      "light",
+      "editorial",
+      "Shaders & WebGL"
+    ],
+    "stack": "Ascii \u00b7 Halftone \u00b7 Print",
+    "featured": true,
+    "order": 114,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/halftone",
+    "description": "Halftone template (ascii, halftone, print, light, editorial) \u2014 inside templates-pack-02."
+  },
+  {
+    "name": "tmpl-cloudline",
+    "title": "Cloudline",
+    "category": "3D & Interactive",
+    "tags": [
+      "webgl",
+      "3d",
+      "raymarch",
+      "clouds",
+      "light",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 3D \u00b7 Raymarch",
+    "featured": true,
+    "order": 115,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/cloudline",
+    "description": "Cloudline template (webgl, 3d, raymarch, clouds, light) \u2014 inside templates-pack-02."
+  },
+  {
+    "name": "tmpl-seascape",
+    "title": "Seascape",
+    "category": "3D & Interactive",
+    "tags": [
+      "webgl",
+      "3d",
+      "raymarch",
+      "ocean",
+      "light",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 3D \u00b7 Raymarch",
+    "featured": false,
+    "order": 116,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/seascape",
+    "description": "Seascape template (webgl, 3d, raymarch, ocean, light) \u2014 inside templates-pack-02."
+  },
+  {
+    "name": "tmpl-event-horizon",
+    "title": "Event Horizon",
+    "category": "3D & Interactive",
+    "tags": [
+      "webgl",
+      "3d",
+      "raymarch",
+      "space",
+      "dark",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 3D \u00b7 Raymarch",
+    "featured": false,
+    "order": 117,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/event-horizon",
+    "description": "Event Horizon template (webgl, 3d, raymarch, space, dark) \u2014 inside templates-pack-02."
+  },
+  {
+    "name": "tmpl-prism-glass",
+    "title": "Prism Glass",
+    "category": "3D & Interactive",
+    "tags": [
+      "webgl",
+      "3d",
+      "raymarch",
+      "glass",
+      "light",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 3D \u00b7 Raymarch",
+    "featured": false,
+    "order": 118,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/prism-glass",
+    "description": "Prism Glass template (webgl, 3d, raymarch, glass, light) \u2014 inside templates-pack-02."
+  },
+  {
+    "name": "tmpl-orbit-globe",
+    "title": "Orbit",
+    "category": "3D & Interactive",
+    "tags": [
+      "webgl",
+      "3d",
+      "globe",
+      "fintech",
+      "dark",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 3D \u00b7 Globe",
+    "featured": false,
+    "order": 119,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-02/tree/main/orbit-globe",
+    "description": "Orbit template (webgl, 3d, globe, fintech, dark) \u2014 inside templates-pack-02."
+  },
+  {
+    "name": "tmpl-mercury",
+    "title": "Mercury",
+    "category": "3D & Interactive",
+    "tags": [
+      "webgl",
+      "3d",
+      "raymarch",
+      "ai",
+      "dark",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 3D \u00b7 Raymarch",
+    "featured": false,
+    "order": 120,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/mercury",
+    "description": "Mercury template (webgl, 3d, raymarch, ai, dark) \u2014 inside templates-pack-03."
+  },
+  {
+    "name": "tmpl-ash-king",
+    "title": "Ash King",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "depth",
+      "dark",
+      "chess",
+      "storm",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Dark",
+    "featured": false,
+    "order": 121,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/ash-king",
+    "description": "Ash King template (image, depth, dark, chess, storm) \u2014 inside templates-pack-03."
+  },
+  {
+    "name": "tmpl-pixel-sword",
+    "title": "Pixel Sword",
+    "category": "Games & Apps",
+    "tags": [
+      "image",
+      "pixel",
+      "gaming",
+      "hackathon",
+      "jam",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Pixel \u00b7 Gaming",
+    "featured": false,
+    "order": 122,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/pixel-sword",
+    "description": "Pixel Sword template (image, pixel, gaming, hackathon, jam) \u2014 inside templates-pack-03."
+  },
+  {
+    "name": "tmpl-smoke-dragon",
+    "title": "Smoke Dragon",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "rig",
+      "smoke",
+      "light",
+      "ai",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 RIG \u00b7 Smoke",
+    "featured": false,
+    "order": 123,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/smoke-dragon",
+    "description": "Smoke Dragon template (image, rig, smoke, light, ai) \u2014 inside templates-pack-03."
+  },
+  {
+    "name": "tmpl-ink-dragon",
+    "title": "Ink Dragon",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "rig",
+      "ink",
+      "light",
+      "tattoo",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 RIG \u00b7 INK",
+    "featured": false,
+    "order": 124,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/ink-dragon",
+    "description": "Ink Dragon template (image, rig, ink, light, tattoo) \u2014 inside templates-pack-03."
+  },
+  {
+    "name": "tmpl-desert-dragon",
+    "title": "Desert Dragon",
+    "category": "Games & Apps",
+    "tags": [
+      "image",
+      "rig",
+      "fantasy",
+      "gaming",
+      "cinematic",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 RIG \u00b7 Fantasy",
+    "featured": false,
+    "order": 125,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/desert-dragon",
+    "description": "Desert Dragon template (image, rig, fantasy, gaming, cinematic) \u2014 inside templates-pack-03."
+  },
+  {
+    "name": "tmpl-red-dragon",
+    "title": "Red Dragon",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "depth",
+      "fantasy",
+      "book",
+      "fire",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Fantasy",
+    "featured": false,
+    "order": 126,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/red-dragon",
+    "description": "Red Dragon template (image, depth, fantasy, book, fire) \u2014 inside templates-pack-03."
+  },
+  {
+    "name": "tmpl-ruins",
+    "title": "Ruins",
+    "category": "Games & Apps",
+    "tags": [
+      "image",
+      "depth",
+      "fantasy",
+      "gaming",
+      "cinematic",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Fantasy",
+    "featured": false,
+    "order": 127,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/ruins",
+    "description": "Ruins template (image, depth, fantasy, gaming, cinematic) \u2014 inside templates-pack-03."
+  },
+  {
+    "name": "tmpl-glitch",
+    "title": "Glitch",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "image",
+      "art",
+      "exhibition",
+      "glitch",
+      "poster",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 ART \u00b7 Exhibition",
+    "featured": false,
+    "order": 128,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/glitch",
+    "description": "Glitch template (image, art, exhibition, glitch, poster) \u2014 inside templates-pack-03."
+  },
+  {
+    "name": "tmpl-ukiyo",
+    "title": "Ukiyo",
+    "category": "Minimal",
+    "tags": [
+      "image",
+      "water",
+      "restaurant",
+      "japan",
+      "minimal",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Water \u00b7 Restaurant",
+    "featured": false,
+    "order": 129,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-03/tree/main/ukiyo",
+    "description": "Ukiyo template (image, water, restaurant, japan, minimal) \u2014 inside templates-pack-03."
+  },
+  {
+    "name": "tmpl-pocket",
+    "title": "Pocket",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "depth",
+      "product",
+      "ecommerce",
+      "retro",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Product",
+    "featured": false,
+    "order": 130,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/pocket",
+    "description": "Pocket template (image, depth, product, ecommerce, retro) \u2014 inside templates-pack-04."
+  },
+  {
+    "name": "tmpl-meadow",
+    "title": "Meadow",
+    "category": "Games & Apps",
+    "tags": [
+      "image",
+      "depth",
+      "gaming",
+      "cozy",
+      "pixel",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Gaming",
+    "featured": false,
+    "order": 131,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/meadow",
+    "description": "Meadow template (image, depth, gaming, cozy, pixel) \u2014 inside templates-pack-04."
+  },
+  {
+    "name": "tmpl-grotto",
+    "title": "Grotto",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "depth",
+      "water",
+      "wellness",
+      "focus",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Water",
+    "featured": false,
+    "order": 132,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/grotto",
+    "description": "Grotto template (image, depth, water, wellness, focus) \u2014 inside templates-pack-04."
+  },
+  {
+    "name": "tmpl-stipple",
+    "title": "Stipple",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "image",
+      "dither",
+      "creative",
+      "code",
+      "art",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Dither \u00b7 Creative",
+    "featured": false,
+    "order": 133,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/stipple",
+    "description": "Stipple template (image, dither, creative, code, art) \u2014 inside templates-pack-04."
+  },
+  {
+    "name": "tmpl-aurora",
+    "title": "Aurora",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "depth",
+      "travel",
+      "night",
+      "luxury",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Travel",
+    "featured": false,
+    "order": 134,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/aurora",
+    "description": "Aurora template (image, depth, travel, night, luxury) \u2014 inside templates-pack-04."
+  },
+  {
+    "name": "tmpl-sunset-ridge",
+    "title": "Sunset Ridge",
+    "category": "Games & Apps",
+    "tags": [
+      "image",
+      "depth",
+      "gaming",
+      "cinematic",
+      "dark",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Gaming",
+    "featured": false,
+    "order": 135,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/sunset-ridge",
+    "description": "Sunset Ridge template (image, depth, gaming, cinematic, dark) \u2014 inside templates-pack-04."
+  },
+  {
+    "name": "tmpl-twilight",
+    "title": "Twilight",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "sky",
+      "wedding",
+      "event",
+      "serif",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 SKY \u00b7 Wedding",
+    "featured": false,
+    "order": 136,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/twilight",
+    "description": "Twilight template (image, sky, wedding, event, serif) \u2014 inside templates-pack-04."
+  },
+  {
+    "name": "tmpl-evergreen",
+    "title": "Evergreen",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "depth",
+      "nature",
+      "nonprofit",
+      "climate",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Nature",
+    "featured": false,
+    "order": 137,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/evergreen",
+    "description": "Evergreen template (image, depth, nature, nonprofit, climate) \u2014 inside templates-pack-04."
+  },
+  {
+    "name": "tmpl-riptide",
+    "title": "Riptide",
+    "category": "Cybersecurity",
+    "tags": [
+      "image",
+      "grain",
+      "security",
+      "dark",
+      "saas",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Grain \u00b7 Security",
+    "featured": false,
+    "order": 138,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/riptide",
+    "description": "Riptide template (image, grain, security, dark, saas) \u2014 inside templates-pack-04."
+  },
+  {
+    "name": "tmpl-sandstorm",
+    "title": "Sandstorm",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "flow",
+      "fashion",
+      "ecommerce",
+      "light",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Flow \u00b7 Fashion",
+    "featured": false,
+    "order": 139,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-04/tree/main/sandstorm",
+    "description": "Sandstorm template (image, flow, fashion, ecommerce, light) \u2014 inside templates-pack-04."
+  },
+  {
+    "name": "tmpl-tidewave",
+    "title": "Tidewave",
+    "category": "Dashboards",
+    "tags": [
+      "image",
+      "depth",
+      "saas",
+      "dashboard",
+      "colorful",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Saas",
+    "featured": false,
+    "order": 140,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/tidewave",
+    "description": "Tidewave template (image, depth, saas, dashboard, colorful) \u2014 inside templates-pack-05."
+  },
+  {
+    "name": "tmpl-static",
+    "title": "Static",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "image",
+      "grain",
+      "podcast",
+      "audio",
+      "bold",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Grain \u00b7 Podcast",
+    "featured": false,
+    "order": 141,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/static",
+    "description": "Static template (image, grain, podcast, audio, bold) \u2014 inside templates-pack-05."
+  },
+  {
+    "name": "tmpl-fuji",
+    "title": "Fuji",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "landscape",
+      "japan",
+      "education",
+      "app",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Landscape \u00b7 Japan",
+    "featured": false,
+    "order": 142,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/fuji",
+    "description": "Fuji template (image, landscape, japan, education, app) \u2014 inside templates-pack-05."
+  },
+  {
+    "name": "tmpl-canyon-blue",
+    "title": "Canyon Blue",
+    "category": "Dashboards",
+    "tags": [
+      "image",
+      "depth",
+      "auth",
+      "signup",
+      "saas",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Auth",
+    "featured": false,
+    "order": 143,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/canyon-blue",
+    "description": "Canyon Blue template (image, depth, auth, signup, saas) \u2014 inside templates-pack-05."
+  },
+  {
+    "name": "tmpl-canyon-magenta",
+    "title": "Canyon Magenta",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "depth",
+      "ai",
+      "chat",
+      "app",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 AI",
+    "featured": false,
+    "order": 144,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/canyon-magenta",
+    "description": "Canyon Magenta template (image, depth, ai, chat, app) \u2014 inside templates-pack-05."
+  },
+  {
+    "name": "tmpl-canyon-violet",
+    "title": "Canyon Violet",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "depth",
+      "mac",
+      "app",
+      "productivity",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 MAC",
+    "featured": false,
+    "order": 145,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/canyon-violet",
+    "description": "Canyon Violet template (image, depth, mac, app, productivity) \u2014 inside templates-pack-05."
+  },
+  {
+    "name": "tmpl-thermal",
+    "title": "Thermal",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "image",
+      "gradient",
+      "devtool",
+      "infra",
+      "bold",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Gradient \u00b7 Devtool",
+    "featured": false,
+    "order": 146,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/thermal",
+    "description": "Thermal template (image, gradient, devtool, infra, bold) \u2014 inside templates-pack-05."
+  },
+  {
+    "name": "tmpl-spectrum",
+    "title": "Spectrum",
+    "category": "Minimal",
+    "tags": [
+      "image",
+      "gradient",
+      "newsletter",
+      "editorial",
+      "serif",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Gradient \u00b7 Newsletter",
+    "featured": false,
+    "order": 147,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/spectrum",
+    "description": "Spectrum template (image, gradient, newsletter, editorial, serif) \u2014 inside templates-pack-05."
+  },
+  {
+    "name": "tmpl-stratosphere",
+    "title": "Stratosphere",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "sky",
+      "space",
+      "launch",
+      "countdown",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 SKY \u00b7 Space",
+    "featured": false,
+    "order": 148,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/stratosphere",
+    "description": "Stratosphere template (image, sky, space, launch, countdown) \u2014 inside templates-pack-05."
+  },
+  {
+    "name": "tmpl-silk",
+    "title": "Silk",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "depth",
+      "light",
+      "product",
+      "keynote",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Light",
+    "featured": false,
+    "order": 149,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-05/tree/main/silk",
+    "description": "Silk template (image, depth, light, product, keynote) \u2014 inside templates-pack-05."
+  },
+  {
+    "name": "tmpl-redwood",
+    "title": "Redwood",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "depth",
+      "nature",
+      "travel",
+      "booking",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Depth \u00b7 Nature",
+    "featured": false,
+    "order": 150,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/redwood",
+    "description": "Redwood template (image, depth, nature, travel, booking) \u2014 inside templates-pack-06."
+  },
+  {
+    "name": "tmpl-reed-flame",
+    "title": "Reed Flame",
+    "category": "Games & Apps",
+    "tags": [
+      "image",
+      "glass",
+      "gaming",
+      "launch",
+      "bold",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Glass \u00b7 Gaming",
+    "featured": false,
+    "order": 151,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/reed-flame",
+    "description": "Reed Flame template (image, glass, gaming, launch, bold) \u2014 inside templates-pack-06."
+  },
+  {
+    "name": "tmpl-reed-spectrum",
+    "title": "Reed Spectrum",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "glass",
+      "app",
+      "fintech",
+      "mobile",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Glass \u00b7 APP",
+    "featured": false,
+    "order": 152,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/reed-spectrum",
+    "description": "Reed Spectrum template (image, glass, app, fintech, mobile) \u2014 inside templates-pack-06."
+  },
+  {
+    "name": "tmpl-reed-ember",
+    "title": "Reed Ember",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "glass",
+      "studio",
+      "film",
+      "dark",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Glass \u00b7 Studio",
+    "featured": false,
+    "order": 153,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/reed-ember",
+    "description": "Reed Ember template (image, glass, studio, film, dark) \u2014 inside templates-pack-06."
+  },
+  {
+    "name": "tmpl-reed-crimson",
+    "title": "Reed Crimson",
+    "category": "Landing Pages",
+    "tags": [
+      "image",
+      "glass",
+      "music",
+      "album",
+      "dark",
+      "Landing Pages"
+    ],
+    "stack": "Image \u00b7 Glass \u00b7 Music",
+    "featured": false,
+    "order": 154,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/reed-crimson",
+    "description": "Reed Crimson template (image, glass, music, album, dark) \u2014 inside templates-pack-06."
+  },
+  {
+    "name": "tmpl-reed-rose",
+    "title": "Reed Rose",
+    "category": "Dashboards",
+    "tags": [
+      "webgl",
+      "glass",
+      "pastel",
+      "design",
+      "saas",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Glass \u00b7 Pastel",
+    "featured": false,
+    "order": 155,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/reed-rose",
+    "description": "Reed Rose template (webgl, glass, pastel, design, saas) \u2014 inside templates-pack-06."
+  },
+  {
+    "name": "tmpl-fluted",
+    "title": "Fluted",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "webgl",
+      "glass",
+      "refraction",
+      "interactive",
+      "privacy",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Glass \u00b7 Refraction",
+    "featured": false,
+    "order": 156,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/fluted",
+    "description": "Fluted template (webgl, glass, refraction, interactive, privacy) \u2014 inside templates-pack-06."
+  },
+  {
+    "name": "tmpl-beam",
+    "title": "Beam",
+    "category": "Minimal",
+    "tags": [
+      "webgl",
+      "dark",
+      "red",
+      "minimal",
+      "product",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Dark \u00b7 RED",
+    "featured": false,
+    "order": 157,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/beam",
+    "description": "Beam template (webgl, dark, red, minimal, product) \u2014 inside templates-pack-06."
+  },
+  {
+    "name": "tmpl-solstice",
+    "title": "Solstice",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "webgl",
+      "cinematic",
+      "film",
+      "game",
+      "launch",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Cinematic \u00b7 Film",
+    "featured": false,
+    "order": 158,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/solstice",
+    "description": "Solstice template (webgl, cinematic, film, game, launch) \u2014 inside templates-pack-06."
+  },
+  {
+    "name": "tmpl-aura",
+    "title": "Aura",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "webgl",
+      "orb",
+      "light",
+      "app",
+      "wellness",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 ORB \u00b7 Light",
+    "featured": false,
+    "order": 159,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-06/tree/main/aura",
+    "description": "Aura template (webgl, orb, light, app, wellness) \u2014 inside templates-pack-06."
+  },
+  {
+    "name": "tmpl-dusk",
+    "title": "Dusk",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "webgl",
+      "gradient",
+      "portfolio",
+      "serif",
+      "personal",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Gradient \u00b7 Portfolio",
+    "featured": false,
+    "order": 160,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/dusk",
+    "description": "Dusk template (webgl, gradient, portfolio, serif, personal) \u2014 inside templates-pack-07."
+  },
+  {
+    "name": "tmpl-abyss",
+    "title": "Abyss",
+    "category": "Dashboards",
+    "tags": [
+      "webgl",
+      "water",
+      "dark",
+      "data",
+      "saas",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Water \u00b7 Dark",
+    "featured": false,
+    "order": 161,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/abyss",
+    "description": "Abyss template (webgl, water, dark, data, saas) \u2014 inside templates-pack-07."
+  },
+  {
+    "name": "tmpl-daybreak",
+    "title": "Daybreak",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "webgl",
+      "glow",
+      "waitlist",
+      "coming-soon",
+      "dark",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Glow \u00b7 Waitlist",
+    "featured": false,
+    "order": 162,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/daybreak",
+    "description": "Daybreak template (webgl, glow, waitlist, coming-soon, dark) \u2014 inside templates-pack-07."
+  },
+  {
+    "name": "tmpl-nimbus",
+    "title": "Nimbus",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "webgl",
+      "clouds",
+      "devtool",
+      "serif",
+      "dark",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Clouds \u00b7 Devtool",
+    "featured": false,
+    "order": 163,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/nimbus",
+    "description": "Nimbus template (webgl, clouds, devtool, serif, dark) \u2014 inside templates-pack-07."
+  },
+  {
+    "name": "tmpl-prism",
+    "title": "Prism",
+    "category": "Minimal",
+    "tags": [
+      "webgl",
+      "gradient",
+      "neon",
+      "agency",
+      "bold",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Gradient \u00b7 Neon",
+    "featured": false,
+    "order": 164,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/prism",
+    "description": "Prism template (webgl, gradient, neon, agency, bold) \u2014 inside templates-pack-07."
+  },
+  {
+    "name": "tmpl-bokeh",
+    "title": "Bokeh",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "webgl",
+      "dark",
+      "ai",
+      "prompt",
+      "glass",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Dark \u00b7 AI",
+    "featured": false,
+    "order": 165,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/bokeh",
+    "description": "Bokeh template (webgl, dark, ai, prompt, glass) \u2014 inside templates-pack-07."
+  },
+  {
+    "name": "tmpl-ember",
+    "title": "Ember",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "webgl",
+      "gradient",
+      "event",
+      "hackathon",
+      "bold",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Gradient \u00b7 Event",
+    "featured": false,
+    "order": 166,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/ember",
+    "description": "Ember template (webgl, gradient, event, hackathon, bold) \u2014 inside templates-pack-07."
+  },
+  {
+    "name": "tmpl-eclipse",
+    "title": "Eclipse",
+    "category": "Minimal",
+    "tags": [
+      "webgl",
+      "gradient",
+      "grain",
+      "editorial",
+      "light",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Gradient \u00b7 Grain",
+    "featured": false,
+    "order": 167,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/eclipse",
+    "description": "Eclipse template (webgl, gradient, grain, editorial, light) \u2014 inside templates-pack-07."
+  },
+  {
+    "name": "tmpl-ultraviolet",
+    "title": "Ultraviolet",
+    "category": "Shaders & WebGL",
+    "tags": [
+      "webgl",
+      "gradient",
+      "grain",
+      "dark",
+      "ai",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Gradient \u00b7 Grain",
+    "featured": false,
+    "order": 168,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/ultraviolet",
+    "description": "Ultraviolet template (webgl, gradient, grain, dark, ai) \u2014 inside templates-pack-07."
+  },
+  {
+    "name": "tmpl-aurora-horizon",
+    "title": "Aurora Horizon",
+    "category": "Dashboards",
+    "tags": [
+      "webgl",
+      "gradient",
+      "dark",
+      "saas",
+      "Shaders & WebGL"
+    ],
+    "stack": "Webgl \u00b7 Gradient \u00b7 Dark",
+    "featured": false,
+    "order": 169,
+    "repoUrl": "https://github.com/arenredd-web-vault/templates-pack-07/tree/main/aurora-horizon",
+    "description": "Aurora Horizon template (webgl, gradient, dark, saas) \u2014 inside templates-pack-07."
   }
 ];

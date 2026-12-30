@@ -3,6 +3,7 @@
 
   const CATEGORIES = [
     'All',
+    'Shaders & WebGL',
     'Forms & UI',
     'Landing Pages',
     '3D & Interactive',
