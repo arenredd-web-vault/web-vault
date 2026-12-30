@@ -11,7 +11,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -150,
     "repoUrl": "https://github.com/arenredd-web-vault/tapedeck-os-95",
-    "description": "Retro 90s TapeDeck OS 95 interactive web app (React, TypeScript, Vite)."
+    "description": "Retro 90s TapeDeck OS 95 interactive web app (React, TypeScript, Vite).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/tapedeck-os-95/"
   },
   {
     "name": "innovation-application-portal",
@@ -25,7 +26,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -149,
     "repoUrl": "https://github.com/arenredd-web-vault/innovation-application-portal",
-    "description": "Full Innovation Application Portal with AI detector backend and all 14 form/landing design variants."
+    "description": "Full Innovation Application Portal with AI detector backend and all 14 form/landing design variants.",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/innovation-application-portal/"
   },
   {
     "name": "login-3d-avatar",
@@ -38,7 +40,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -200,
     "repoUrl": "https://github.com/arenredd-web-vault/login-3d-avatar",
-    "description": "Interactive 3D rigged avatar login page with spotlight backdrop, head tracking, emoji animation switcher bar, wrong-password facepalm, and celebratory backflip."
+    "description": "Interactive 3D rigged avatar login page with spotlight backdrop, head tracking, emoji animation switcher bar, wrong-password facepalm, and celebratory backflip.",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/login-3d-avatar/"
   },
   {
     "name": "landing-saltline",
@@ -52,7 +55,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -100,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-saltline",
-    "description": "Saltline full landing page template (single-file HTML/CSS/JS)."
+    "description": "Saltline full landing page template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/landing-saltline/"
   },
   {
     "name": "landing-skytear",
@@ -66,7 +70,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -99,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-skytear",
-    "description": "Skytear full landing page template (single-file HTML/CSS/JS)."
+    "description": "Skytear full landing page template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/landing-skytear/"
   },
   {
     "name": "landing-haulpoint",
@@ -79,7 +84,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -98,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-haulpoint",
-    "description": "Haulpoint full logistics/operations landing page template (single-file HTML/CSS/JS)."
+    "description": "Haulpoint full logistics/operations landing page template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/landing-haulpoint/"
   },
   {
     "name": "landing-alpine",
@@ -93,7 +99,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -97,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-alpine",
-    "description": "Alpine crisp outdoor/editorial landing page template (single-file HTML/CSS/JS)."
+    "description": "Alpine crisp outdoor/editorial landing page template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/landing-alpine/"
   },
   {
     "name": "landing-ambrel",
@@ -107,7 +114,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -96,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-ambrel",
-    "description": "Ambrel warm editorial landing page template (single-file HTML/CSS/JS)."
+    "description": "Ambrel warm editorial landing page template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/landing-ambrel/"
   },
   {
     "name": "form-gridwork",
@@ -162,7 +170,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -92,
     "repoUrl": "https://github.com/arenredd-web-vault/form-mainframe",
-    "description": "Mainframe technical brutalist form design template (single-file HTML/CSS/JS)."
+    "description": "Mainframe technical brutalist form design template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/form-mainframe/"
   },
   {
     "name": "form-cutora",
@@ -175,7 +184,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -91,
     "repoUrl": "https://github.com/arenredd-web-vault/form-cutora",
-    "description": "Cutora sharp editorial form design template (single-file HTML/CSS/JS)."
+    "description": "Cutora sharp editorial form design template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/form-cutora/"
   },
   {
     "name": "form-peregrine",
@@ -188,7 +198,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -90,
     "repoUrl": "https://github.com/arenredd-web-vault/form-peregrine",
-    "description": "Peregrine clean high-craft application form design template (single-file HTML/CSS/JS)."
+    "description": "Peregrine clean high-craft application form design template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/form-peregrine/"
   },
   {
     "name": "form-echoid",
@@ -201,7 +212,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -89,
     "repoUrl": "https://github.com/arenredd-web-vault/form-echoid",
-    "description": "Echoid expressive modern form design template (single-file HTML/CSS/JS)."
+    "description": "Echoid expressive modern form design template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/form-echoid/"
   },
   {
     "name": "form-velvetwave",
@@ -214,7 +226,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -88,
     "repoUrl": "https://github.com/arenredd-web-vault/form-velvetwave",
-    "description": "Velvetwave fluid gradient form design template (single-file HTML/CSS/JS)."
+    "description": "Velvetwave fluid gradient form design template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/form-velvetwave/"
   },
   {
     "name": "form-aurai",
@@ -227,7 +240,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -87,
     "repoUrl": "https://github.com/arenredd-web-vault/form-aurai",
-    "description": "Aurai minimal atmospheric form design template (single-file HTML/CSS/JS)."
+    "description": "Aurai minimal atmospheric form design template (single-file HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/form-aurai/"
   },
   {
     "name": "portfolio-visual-archive-faruq",
@@ -241,7 +255,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -9,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-visual-archive-faruq",
-    "description": "Visual archive interactive portfolio of Faruq (React, TypeScript, Vite, Tailwind, Motion)."
+    "description": "Visual archive interactive portfolio of Faruq (React, TypeScript, Vite, Tailwind, Motion).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/portfolio-visual-archive-faruq/"
   },
   {
     "name": "landing-kasane-interactive",
@@ -255,7 +270,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -8,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-kasane-interactive",
-    "description": "Kasane interactive film and spatial showcase with prompts and assets."
+    "description": "Kasane interactive film and spatial showcase with prompts and assets.",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/landing-kasane-interactive/"
   },
   {
     "name": "landing-mosey-interactive",
@@ -269,7 +285,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -7,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-mosey-interactive",
-    "description": "Mosey interactive 3D and audio experience showcase with prompts and assets."
+    "description": "Mosey interactive 3D and audio experience showcase with prompts and assets.",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/landing-mosey-interactive/"
   },
   {
     "name": "app-aqua-os-lost-at-sea",
@@ -283,7 +300,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -6,
     "repoUrl": "https://github.com/arenredd-web-vault/app-aqua-os-lost-at-sea",
-    "description": "Aqua OS / Lost at Sea interactive web app (React, Vite, Three.js, Rapier2D, GSAP)."
+    "description": "Aqua OS / Lost at Sea interactive web app (React, Vite, Three.js, Rapier2D, GSAP).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/app-aqua-os-lost-at-sea/"
   },
   {
     "name": "game-brasswater-foundry",
@@ -296,7 +314,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -5,
     "repoUrl": "https://github.com/arenredd-web-vault/game-brasswater-foundry",
-    "description": "Brasswater Foundry interactive browser game and atmospheric hall showcase (HTML, CSS, JS)."
+    "description": "Brasswater Foundry interactive browser game and atmospheric hall showcase (HTML, CSS, JS).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/game-brasswater-foundry/"
   },
   {
     "name": "editorial-folvra-linen",
@@ -310,7 +329,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -4,
     "repoUrl": "https://github.com/arenredd-web-vault/editorial-folvra-linen",
-    "description": "Folvra editorial linen journal and art showcase (HTML, CSS, JS)."
+    "description": "Folvra editorial linen journal and art showcase (HTML, CSS, JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/editorial-folvra-linen/"
   },
   {
     "name": "landing-tarnfield-linen",
@@ -324,7 +344,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": -3,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-tarnfield-linen",
-    "description": "Tarnfield single-file interactive linen showcase (HTML, CSS, JS)."
+    "description": "Tarnfield single-file interactive linen showcase (HTML, CSS, JS).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/landing-tarnfield-linen/"
   },
   {
     "name": "assets-sunfox-remake-kit",
@@ -337,7 +358,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": -2,
     "repoUrl": "https://github.com/arenredd-web-vault/assets-sunfox-remake-kit",
-    "description": "Sunfox remake kit with editable desktop/mobile layouts, templates, examples, and visual references."
+    "description": "Sunfox remake kit with editable desktop/mobile layouts, templates, examples, and visual references.",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/assets-sunfox-remake-kit/"
   },
   {
     "name": "assets-verdant-framer-kit",
@@ -350,7 +372,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": -1,
     "repoUrl": "https://github.com/arenredd-web-vault/assets-verdant-framer-kit",
-    "description": "Verdant x Framer asset kit, prompts, and automation guides."
+    "description": "Verdant x Framer asset kit, prompts, and automation guides.",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/assets-verdant-framer-kit/"
   },
   {
     "name": "portfolio-cloud-fullstack-hemadharshini",
@@ -363,7 +386,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 0,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-cloud-fullstack-hemadharshini",
-    "description": "Cloud computing and full-stack developer portfolio of Hemadharshini M (React, TypeScript, Vite, Tailwind)."
+    "description": "Cloud computing and full-stack developer portfolio of Hemadharshini M (React, TypeScript, Vite, Tailwind).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/portfolio-cloud-fullstack-hemadharshini/"
   },
   {
     "name": "portfolio-ai-security-marcobellingeri",
@@ -377,7 +401,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 1,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-ai-security-marcobellingeri",
-    "description": "Bilingual EN/IT personal site and RAG magazine engine of Marco Bellingeri (Astro, TypeScript, Node)."
+    "description": "Bilingual EN/IT personal site and RAG magazine engine of Marco Bellingeri (Astro, TypeScript, Node).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/portfolio-ai-security-marcobellingeri/"
   },
   {
     "name": "portfolio-cloud-cybersec-anandram",
@@ -390,7 +415,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 2,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-cloud-cybersec-anandram",
-    "description": "Cybersecurity and cloud engineer portfolio of Anandram Mohan (React, TypeScript, Vite, Tailwind)."
+    "description": "Cybersecurity and cloud engineer portfolio of Anandram Mohan (React, TypeScript, Vite, Tailwind).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/portfolio-cloud-cybersec-anandram/"
   },
   {
     "name": "portfolio-cybersec-terminal-adriankade",
@@ -404,7 +430,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 3,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-cybersec-terminal-adriankade",
-    "description": "Csume V4 ethical hacker and cybersecurity terminal-style portfolio template (Framer static export)."
+    "description": "Csume V4 ethical hacker and cybersecurity terminal-style portfolio template (Framer static export).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/portfolio-cybersec-terminal-adriankade/"
   },
   {
     "name": "agency-spatial-design-tracewood",
@@ -418,7 +445,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 4,
     "repoUrl": "https://github.com/arenredd-web-vault/agency-spatial-design-tracewood",
-    "description": "Single-file spatial and interactive design studio website for Tracewood in Lisbon (HTML/CSS/JS)."
+    "description": "Single-file spatial and interactive design studio website for Tracewood in Lisbon (HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/agency-spatial-design-tracewood/"
   },
   {
     "name": "landing-samurai-history-unifiers-v2",
@@ -431,7 +459,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 5,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-samurai-history-unifiers-v2",
-    "description": "Unifiers of Japan historical samurai interactive showcase v2 (Framer static export)."
+    "description": "Unifiers of Japan historical samurai interactive showcase v2 (Framer static export).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/landing-samurai-history-unifiers-v2/"
   },
   {
     "name": "cybersec-portfolio-rewritten2",
@@ -445,7 +474,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 6,
     "repoUrl": "https://github.com/arenredd-web-vault/cybersec-portfolio-rewritten2",
-    "description": "Single-file partial text rewrite v2 of Csume V4 cybersecurity Framer portfolio."
+    "description": "Single-file partial text rewrite v2 of Csume V4 cybersecurity Framer portfolio.",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/cybersec-portfolio-rewritten2/"
   },
   {
     "name": "tutorial-diffui-renaissance-demos",
@@ -459,7 +489,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 7,
     "repoUrl": "https://github.com/arenredd-web-vault/tutorial-diffui-renaissance-demos",
-    "description": "Meng To DiffUI tutorial HTML demos, prompt pack, and guide (HTML, Three.js)."
+    "description": "Meng To DiffUI tutorial HTML demos, prompt pack, and guide (HTML, Three.js).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/tutorial-diffui-renaissance-demos/"
   },
   {
     "name": "portfolio-webgl-nuxt-hisamikurita-v2",
@@ -472,7 +503,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 8,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-webgl-nuxt-hisamikurita-v2",
-    "description": "WebGL creative portfolio of Hisami Kurita v2 copy (Vue, Nuxt.js, Three.js, GSAP)."
+    "description": "WebGL creative portfolio of Hisami Kurita v2 copy (Vue, Nuxt.js, Three.js, GSAP).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/portfolio-webgl-nuxt-hisamikurita/"
   },
   {
     "name": "portfolio-cloud-mlops-sagargupta-v2",
@@ -485,7 +517,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 9,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-cloud-mlops-sagargupta-v2",
-    "description": "Standalone local dark glassmorphism portfolio of Sagar Gupta (HTML, CSS)."
+    "description": "Standalone local dark glassmorphism portfolio of Sagar Gupta (HTML, CSS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/portfolio-cloud-mlops-sagargupta-v2/"
   },
   {
     "name": "landing-cybersec-cipher-v2",
@@ -498,7 +531,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 10,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-cybersec-cipher-v2",
-    "description": "CIPHER cybersecurity landing template v2 copy (Framer static export)."
+    "description": "CIPHER cybersecurity landing template v2 copy (Framer static export).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/landing-cybersec-cipher-v2/"
   },
   {
     "name": "portfolio-webgl-nuxt-hisamikurita",
@@ -512,7 +546,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 11,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-webgl-nuxt-hisamikurita",
-    "description": "WebGL creative portfolio of Hisami Kurita (Vue, Nuxt.js, Three.js, GSAP)."
+    "description": "WebGL creative portfolio of Hisami Kurita (Vue, Nuxt.js, Three.js, GSAP).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/portfolio-webgl-nuxt-hisamikurita/"
   },
   {
     "name": "portfolio-webgl-cinematic-gireesh",
@@ -526,7 +561,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 12,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-webgl-cinematic-gireesh",
-    "description": "WebGL cinematic scene portfolio for Gireesh (Framer, WebGL, HTML/JS)."
+    "description": "WebGL cinematic scene portfolio for Gireesh (Framer, WebGL, HTML/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/portfolio-webgl-cinematic-gireesh/"
   },
   {
     "name": "portfolio-vintage-os-noalindqvist",
@@ -540,7 +576,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 13,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-vintage-os-noalindqvist",
-    "description": "Vintage OS draggable desktop portfolio template for Noa Lindqvist (Framer static export)."
+    "description": "Vintage OS draggable desktop portfolio template for Noa Lindqvist (Framer static export).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/portfolio-vintage-os-noalindqvist/"
   },
   {
     "name": "portfolio-terminal-bryansmith",
@@ -554,7 +591,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 14,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-terminal-bryansmith",
-    "description": "Terminal-themed personal developer portfolio of Bryan Smith (HTML, CSS, Vanilla JS)."
+    "description": "Terminal-themed personal developer portfolio of Bryan Smith (HTML, CSS, Vanilla JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/portfolio-terminal-bryansmith/"
   },
   {
     "name": "portfolio-template-shadcn-zolt",
@@ -568,7 +606,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 15,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-template-shadcn-zolt",
-    "description": "Zolt modern Shadcn UI portfolio landing page template (Next.js, Three.js, Tailwind)."
+    "description": "Zolt modern Shadcn UI portfolio landing page template (Next.js, Three.js, Tailwind).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/portfolio-template-shadcn-zolt/"
   },
   {
     "name": "portfolio-rpg-village-wrenalder",
@@ -581,7 +620,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 16,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-rpg-village-wrenalder",
-    "description": "RPG village map portfolio of Wren Alder (Framer static export)."
+    "description": "RPG village map portfolio of Wren Alder (Framer static export).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/portfolio-rpg-village-wrenalder/"
   },
   {
     "name": "portfolio-redirect-sagargupta",
@@ -594,7 +634,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 17,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-redirect-sagargupta",
-    "description": "Root domain redirect portfolio stub for Sagar Gupta (HTML, CSS, JS)."
+    "description": "Root domain redirect portfolio stub for Sagar Gupta (HTML, CSS, JS).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/portfolio-redirect-sagargupta/"
   },
   {
     "name": "portfolio-minimal-rafaelconde",
@@ -607,7 +648,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 18,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-minimal-rafaelconde",
-    "description": "Minimal personal website and project showcase of Rafael Conde (Eleventy, Nunjucks, PostCSS)."
+    "description": "Minimal personal website and project showcase of Rafael Conde (Eleventy, Nunjucks, PostCSS).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/portfolio-minimal-rafaelconde/"
   },
   {
     "name": "portfolio-minimal-bw-ridoydey",
@@ -633,7 +675,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 20,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-developer-sameerasw",
-    "description": "Developer and designer portfolio and docs site of Sameera Wijerathna (Next.js, TypeScript, MDX)."
+    "description": "Developer and designer portfolio and docs site of Sameera Wijerathna (Next.js, TypeScript, MDX).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/portfolio-developer-sameerasw/"
   },
   {
     "name": "portfolio-dark-cinematic-lohitha",
@@ -647,7 +690,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 21,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-dark-cinematic-lohitha",
-    "description": "Dark cinematic gold-accent portfolio of Damisetti Shamya Lohitha (React, TypeScript, Framer Motion, Lenis)."
+    "description": "Dark cinematic gold-accent portfolio of Damisetti Shamya Lohitha (React, TypeScript, Framer Motion, Lenis).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/portfolio-dark-cinematic-lohitha/"
   },
   {
     "name": "portfolio-cinematic-marcusbennet",
@@ -660,7 +704,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 22,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-cinematic-marcusbennet",
-    "description": "Cinematic visuals composer and digital crafter portfolio showcase for Marcus Bennet (React, Vite, Tailwind)."
+    "description": "Cinematic visuals composer and digital crafter portfolio showcase for Marcus Bennet (React, Vite, Tailwind).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/portfolio-cinematic-marcusbennet/"
   },
   {
     "name": "portfolio-3d-rooms-bbangjo",
@@ -673,7 +718,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 23,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-3d-rooms-bbangjo",
-    "description": "Interactive 3D rooms and meadows portfolio of Byeong-geun Jo / bbangjo (Three.js, React, TypeScript)."
+    "description": "Interactive 3D rooms and meadows portfolio of Byeong-geun Jo / bbangjo (Three.js, React, TypeScript).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/portfolio-3d-rooms-bbangjo/"
   },
   {
     "name": "portfolio-3d-robots-gireesh",
@@ -687,7 +733,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 24,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-3d-robots-gireesh",
-    "description": "Scroll-driven software developer portfolio with mouse-tracking 3D robots for Gireesh (HTML/CSS/JS)."
+    "description": "Scroll-driven software developer portfolio with mouse-tracking 3D robots for Gireesh (HTML/CSS/JS).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/portfolio-3d-robots-gireesh/"
   },
   {
     "name": "portfolio-3d-ramen-jessezhou",
@@ -700,7 +747,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 25,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-3d-ramen-jessezhou",
-    "description": "Interactive 3D ramen shop portfolio of Jesse Zhou (Three.js, WebGL, GSAP, Webpack)."
+    "description": "Interactive 3D ramen shop portfolio of Jesse Zhou (Three.js, WebGL, GSAP, Webpack).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/portfolio-3d-ramen-jessezhou/"
   },
   {
     "name": "portfolio-3d-creative-mohitvirli",
@@ -714,7 +762,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 26,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-3d-creative-mohitvirli",
-    "description": "3D creative frontend engineer portfolio of Mohit Virli (Next.js, React Three Fiber, GSAP)."
+    "description": "3D creative frontend engineer portfolio of Mohit Virli (Next.js, React Three Fiber, GSAP).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/portfolio-3d-creative-mohitvirli/"
   },
   {
     "name": "portfolio-3d-car-brunosimon",
@@ -728,7 +777,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 27,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-3d-car-brunosimon",
-    "description": "3D interactive driving world portfolio of Bruno Simon (Three.js, Cannon.js, GSAP, Vite)."
+    "description": "3D interactive driving world portfolio of Bruno Simon (Three.js, Cannon.js, GSAP, Vite).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/portfolio-3d-car-brunosimon/"
   },
   {
     "name": "portfolio-3d-ai-redoyanulhaque",
@@ -741,7 +791,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 28,
     "repoUrl": "https://github.com/arenredd-web-vault/portfolio-3d-ai-redoyanulhaque",
-    "description": "3D interactive developer portfolio of Redoyanul Haque (React, TypeScript, Three.js, GSAP)."
+    "description": "3D interactive developer portfolio of Redoyanul Haque (React, TypeScript, Three.js, GSAP).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/portfolio-3d-ai-redoyanulhaque/"
   },
   {
     "name": "login-monitoring-signal",
@@ -754,7 +805,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 29,
     "repoUrl": "https://github.com/arenredd-web-vault/login-monitoring-signal",
-    "description": "Standalone login page for Signal monitoring platform (HTML, CSS, JS)."
+    "description": "Standalone login page for Signal monitoring platform (HTML, CSS, JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/login-monitoring-signal/"
   },
   {
     "name": "landing-samurai-history-unifiers-v1",
@@ -767,7 +819,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 30,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-samurai-history-unifiers-v1",
-    "description": "Unifiers of Japan historical samurai interactive showcase (Framer static export)."
+    "description": "Unifiers of Japan historical samurai interactive showcase (Framer static export).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/landing-samurai-history-unifiers-v1/"
   },
   {
     "name": "landing-saltcare-iot-nexsis",
@@ -780,7 +833,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 31,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-saltcare-iot-nexsis",
-    "description": "Nexsis Smart SaltCare solar-powered rural IoT startup landing page (React, TypeScript, Vite)."
+    "description": "Nexsis Smart SaltCare solar-powered rural IoT startup landing page (React, TypeScript, Vite).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/landing-saltcare-iot-nexsis/"
   },
   {
     "name": "landing-got-chronicles-scroll",
@@ -793,7 +847,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 32,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-got-chronicles-scroll",
-    "description": "Scroll-driven Game of Thrones chronicles and houses showcase (React, Vite, GSAP)."
+    "description": "Scroll-driven Game of Thrones chronicles and houses showcase (React, Vite, GSAP).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/landing-got-chronicles-scroll/"
   },
   {
     "name": "landing-cybersec-cipher",
@@ -806,7 +861,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 33,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-cybersec-cipher",
-    "description": "CIPHER cybersecurity solutions landing template (Framer static export)."
+    "description": "CIPHER cybersecurity solutions landing template (Framer static export).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/landing-cybersec-cipher/"
   },
   {
     "name": "landing-ai-autonomous-arche",
@@ -819,7 +875,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 34,
     "repoUrl": "https://github.com/arenredd-web-vault/landing-ai-autonomous-arche",
-    "description": "ARCHE autonomous AI systems startup landing template (Framer static export)."
+    "description": "ARCHE autonomous AI systems startup landing template (Framer static export).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/landing-ai-autonomous-arche/"
   },
   {
     "name": "dev-portfolio-template",
@@ -832,7 +889,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 35,
     "repoUrl": "https://github.com/arenredd-web-vault/dev-portfolio-template",
-    "description": "Neovim-inspired developer portfolio template with animated code-wall intro and 8 color themes (HTML, CSS, JS)."
+    "description": "Neovim-inspired developer portfolio template with animated code-wall intro and 8 color themes (HTML, CSS, JS).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/dev-portfolio-template/"
   },
   {
     "name": "dashboard-threat-watch-argus",
@@ -845,7 +903,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 36,
     "repoUrl": "https://github.com/arenredd-web-vault/dashboard-threat-watch-argus",
-    "description": "Argus mobile-frame threat and scam signal monitoring dashboard (React, Vite, Tailwind, Base44)."
+    "description": "Argus mobile-frame threat and scam signal monitoring dashboard (React, Vite, Tailwind, Base44).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/dashboard-threat-watch-argus/"
   },
   {
     "name": "dashboard-exam-prep-studyhive",
@@ -858,7 +917,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 37,
     "repoUrl": "https://github.com/arenredd-web-vault/dashboard-exam-prep-studyhive",
-    "description": "StudyHive Sem 5 CSE honeycomb exam-readiness progress dashboard (React, Vite, Tailwind, Base44)."
+    "description": "StudyHive Sem 5 CSE honeycomb exam-readiness progress dashboard (React, Vite, Tailwind, Base44).",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/dashboard-exam-prep-studyhive/"
   },
   {
     "name": "cybersec-portfolio-rewritten3",
@@ -872,7 +932,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 38,
     "repoUrl": "https://github.com/arenredd-web-vault/cybersec-portfolio-rewritten3",
-    "description": "Single-file partial text rewrite v3 of Csume V4 cybersecurity Framer portfolio."
+    "description": "Single-file partial text rewrite v3 of Csume V4 cybersecurity Framer portfolio.",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/cybersec-portfolio-rewritten3/"
   },
   {
     "name": "cybersec-portfolio-rewritten",
@@ -886,7 +947,8 @@ window.VAULT_TEMPLATES = [
     "featured": false,
     "order": 39,
     "repoUrl": "https://github.com/arenredd-web-vault/cybersec-portfolio-rewritten",
-    "description": "Single-file partial text rewrite of Csume V4 cybersecurity Framer portfolio."
+    "description": "Single-file partial text rewrite of Csume V4 cybersecurity Framer portfolio.",
+    "liveUrl": "https://virumandi108.github.io/form-keylight/cybersec-portfolio-rewritten/"
   },
   {
     "name": "assets-solar-3d-brand-ads-bundle",
@@ -899,7 +961,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 40,
     "repoUrl": "https://github.com/arenredd-web-vault/assets-solar-3d-brand-ads-bundle",
-    "description": "Meng To 3D solar website, brand guide, and advertising concepts tutorial asset bundle (HTML, Three.js, Python)."
+    "description": "Meng To 3D solar website, brand guide, and advertising concepts tutorial asset bundle (HTML, Three.js, Python).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/assets-solar-3d-brand-ads-bundle/"
   },
   {
     "name": "agency-ai-design-atalier",
@@ -912,7 +975,8 @@ window.VAULT_TEMPLATES = [
     "featured": true,
     "order": 41,
     "repoUrl": "https://github.com/arenredd-web-vault/agency-ai-design-atalier",
-    "description": "Agency landing template for Atalier/Atelier AI design team (Framer static export)."
+    "description": "Agency landing template for Atalier/Atelier AI design team (Framer static export).",
+    "liveUrl": "https://virumandi108.github.io/form-greetly/agency-ai-design-atalier/"
   },
   {
     "name": "tmpl-vermilion",
