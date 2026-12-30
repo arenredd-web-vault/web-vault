@@ -1,5 +1,33 @@
 window.VAULT_TEMPLATES = [
   {
+    "name": "tapedeck-os-95",
+    "title": "TapeDeck OS 95",
+    "category": "Terminal & OS",
+    "tags": [
+      "Games & Apps",
+      "3D & Interactive"
+    ],
+    "stack": "React \u00b7 TypeScript \u00b7 Vite",
+    "featured": true,
+    "order": -150,
+    "repoUrl": "https://github.com/arenredd-web-vault/tapedeck-os-95",
+    "description": "Retro 90s TapeDeck OS 95 interactive web app (React, TypeScript, Vite)."
+  },
+  {
+    "name": "innovation-application-portal",
+    "title": "Innovation Portal",
+    "category": "Dashboards",
+    "tags": [
+      "Forms & UI",
+      "Games & Apps"
+    ],
+    "stack": "FastAPI \u00b7 AI Detector \u00b7 14 UIs",
+    "featured": true,
+    "order": -149,
+    "repoUrl": "https://github.com/arenredd-web-vault/innovation-application-portal",
+    "description": "Full Innovation Application Portal with AI detector backend and all 14 form/landing design variants."
+  },
+  {
     "name": "login-3d-avatar",
     "title": "3D Avatar Login",
     "category": "Forms & UI",
