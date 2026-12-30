@@ -139,5 +139,12 @@
     "bytes": 515415,
     "frames": 24,
     "secs": 46.9
+  },
+  {
+    "name": "login-3d-avatar",
+    "ok": true,
+    "bytes": 54993,
+    "frames": 17,
+    "secs": 42.1
   }
 ]

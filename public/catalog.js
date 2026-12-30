@@ -1,5 +1,18 @@
 window.VAULT_TEMPLATES = [
   {
+    "name": "login-3d-avatar",
+    "title": "3D Avatar Login",
+    "category": "Forms & UI",
+    "tags": [
+      "3D & Interactive"
+    ],
+    "stack": "Three.js \u00b7 GLB \u00b7 HTML/JS",
+    "featured": true,
+    "order": -200,
+    "repoUrl": "https://github.com/arenredd-web-vault/login-3d-avatar",
+    "description": "Interactive 3D rigged avatar login page with spotlight backdrop, head tracking, emoji animation switcher bar, wrong-password facepalm, and celebratory backflip."
+  },
+  {
     "name": "landing-saltline",
     "title": "Saltline",
     "category": "Landing Pages",
