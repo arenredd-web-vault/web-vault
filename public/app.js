@@ -120,6 +120,7 @@
           ? `<span class="card-badge" title="Featured">★</span>`
           : '';
         const previewSrc = `./previews/${encodeURIComponent(item.name)}.mp4`;
+        const posterSrc = `./posters/${encodeURIComponent(item.name)}.jpg`;
         return `
           <a
             class="card"
@@ -132,15 +133,16 @@
             <div class="card-media">
               <video
                 src="${previewSrc}"
-                autoplay
+                poster="${posterSrc}"
                 loop
                 muted
                 playsinline
-                preload="metadata"
+                preload="none"
                 aria-label="${escapeHtml(item.title)} live preview"
                 onerror="this.parentElement.classList.add('is-fallback'); this.parentElement.innerHTML='<span class=&quot;fallback-title&quot;>${escapeHtml(item.title).replace(/'/g, '&#39;')}</span><span class=&quot;fallback-stack&quot;>${escapeHtml(item.stack || item.category).replace(/'/g, '&#39;')}</span>';"
               ></video>
               ${badge}
+              <span class="card-play-dot" aria-hidden="true"></span>
               <span class="card-hover-pill">Open Repo ↗</span>
             </div>
             <div class="card-meta">
@@ -211,6 +213,49 @@
 
   scrollRightBtn.addEventListener('click', () => {
     chipsEl.scrollBy({ left: 260, behavior: 'smooth' });
+  });
+
+  // Hover / focus-to-play: zero simultaneous autoplay for buttery 60fps scrolling
+  let activeVideo = null;
+  function stopActiveVideo(except = null) {
+    if (activeVideo && activeVideo !== except) {
+      activeVideo.pause();
+      activeVideo.closest('.card')?.classList.remove('is-playing');
+      activeVideo = null;
+    }
+  }
+  function startCardVideo(card) {
+    const video = card.querySelector('video');
+    if (!video) return;
+    stopActiveVideo(video);
+    activeVideo = video;
+    card.classList.add('is-playing');
+    const p = video.play();
+    if (p && typeof p.catch === 'function') p.catch(() => {});
+  }
+  function stopCardVideo(card) {
+    const video = card.querySelector('video');
+    if (!video) return;
+    video.pause();
+    card.classList.remove('is-playing');
+    if (activeVideo === video) activeVideo = null;
+  }
+
+  gridEl.addEventListener('pointerenter', (e) => {
+    const card = e.target.closest('.card');
+    if (card) startCardVideo(card);
+  }, true);
+  gridEl.addEventListener('pointerleave', (e) => {
+    const card = e.target.closest('.card');
+    if (card && !card.contains(e.relatedTarget)) stopCardVideo(card);
+  }, true);
+  gridEl.addEventListener('focusin', (e) => {
+    const card = e.target.closest('.card');
+    if (card) startCardVideo(card);
+  });
+  gridEl.addEventListener('focusout', (e) => {
+    const card = e.target.closest('.card');
+    if (card && !card.contains(e.relatedTarget)) stopCardVideo(card);
   });
 
   // Keyboard shortcut "/" to focus search, Esc to clear

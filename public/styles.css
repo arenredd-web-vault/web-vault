@@ -654,6 +654,37 @@ button {
   transform: translateY(0);
 }
 
+.card-play-dot {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(10, 10, 14, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(6px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.card-play-dot::after {
+  content: "";
+  width: 0;
+  height: 0;
+  margin-left: 2px;
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+  border-left: 7px solid rgba(255, 255, 255, 0.85);
+}
+
+.card.is-playing .card-play-dot {
+  opacity: 0;
+  transform: scale(0.8);
+}
+
 .card-meta {
   display: flex;
   align-items: baseline;
