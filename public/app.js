@@ -203,6 +203,11 @@
   clearBtn.addEventListener('click', resetFilters);
   emptyResetBtn.addEventListener('click', resetFilters);
 
+  const signOutBtn = document.getElementById('signOutBtn');
+  if (signOutBtn && window.VAULT_AUTH) {
+    signOutBtn.addEventListener('click', () => window.VAULT_AUTH.signOut(true));
+  }
+
   scrollRightBtn.addEventListener('click', () => {
     chipsEl.scrollBy({ left: 260, behavior: 'smooth' });
   });
