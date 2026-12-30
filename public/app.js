@@ -3,10 +3,11 @@
 
   const CATEGORIES = [
     'All',
+    'Forms & UI',
+    'Landing Pages',
     '3D & Interactive',
     'Portfolios',
     'Cybersecurity',
-    'Landing Pages',
     'Dashboards',
     'Agency & Studio',
     'Terminal & OS',

@@ -1,5 +1,191 @@
 window.VAULT_TEMPLATES = [
   {
+    "name": "landing-saltline",
+    "title": "Saltline",
+    "category": "Landing Pages",
+    "tags": [
+      "Scroll Animation",
+      "Minimal"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -100,
+    "repoUrl": "https://github.com/arenredd-web-vault/landing-saltline",
+    "description": "Saltline full landing page template (single-file HTML/CSS/JS)."
+  },
+  {
+    "name": "landing-skytear",
+    "title": "Skytear",
+    "category": "Landing Pages",
+    "tags": [
+      "Scroll Animation",
+      "3D & Interactive"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -99,
+    "repoUrl": "https://github.com/arenredd-web-vault/landing-skytear",
+    "description": "Skytear full landing page template (single-file HTML/CSS/JS)."
+  },
+  {
+    "name": "landing-haulpoint",
+    "title": "Haulpoint",
+    "category": "Landing Pages",
+    "tags": [
+      "Agency & Studio"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -98,
+    "repoUrl": "https://github.com/arenredd-web-vault/landing-haulpoint",
+    "description": "Haulpoint full logistics/operations landing page template (single-file HTML/CSS/JS)."
+  },
+  {
+    "name": "landing-alpine",
+    "title": "Alpine",
+    "category": "Landing Pages",
+    "tags": [
+      "Minimal",
+      "Scroll Animation"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -97,
+    "repoUrl": "https://github.com/arenredd-web-vault/landing-alpine",
+    "description": "Alpine crisp outdoor/editorial landing page template (single-file HTML/CSS/JS)."
+  },
+  {
+    "name": "landing-ambrel",
+    "title": "Ambrel",
+    "category": "Landing Pages",
+    "tags": [
+      "Minimal",
+      "Scroll Animation"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -96,
+    "repoUrl": "https://github.com/arenredd-web-vault/landing-ambrel",
+    "description": "Ambrel warm editorial landing page template (single-file HTML/CSS/JS)."
+  },
+  {
+    "name": "form-gridwork",
+    "title": "Gridwork",
+    "category": "Forms & UI",
+    "tags": [
+      "Minimal"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -95,
+    "repoUrl": "https://github.com/arenredd-web-vault/form-gridwork",
+    "description": "Gridwork structured modern form design template (single-file HTML/CSS/JS)."
+  },
+  {
+    "name": "form-greetly",
+    "title": "Greetly",
+    "category": "Forms & UI",
+    "tags": [
+      "Minimal"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -94,
+    "repoUrl": "https://github.com/arenredd-web-vault/form-greetly",
+    "description": "Greetly friendly onboarding & application form design template (single-file HTML/CSS/JS)."
+  },
+  {
+    "name": "form-keylight",
+    "title": "Keylight",
+    "category": "Forms & UI",
+    "tags": [
+      "Minimal"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -93,
+    "repoUrl": "https://github.com/arenredd-web-vault/form-keylight",
+    "description": "Keylight luminous dark-accent form design template (single-file HTML/CSS/JS)."
+  },
+  {
+    "name": "form-mainframe",
+    "title": "Mainframe",
+    "category": "Forms & UI",
+    "tags": [
+      "Terminal & OS"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -92,
+    "repoUrl": "https://github.com/arenredd-web-vault/form-mainframe",
+    "description": "Mainframe technical brutalist form design template (single-file HTML/CSS/JS)."
+  },
+  {
+    "name": "form-cutora",
+    "title": "Cutora",
+    "category": "Forms & UI",
+    "tags": [
+      "Minimal"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -91,
+    "repoUrl": "https://github.com/arenredd-web-vault/form-cutora",
+    "description": "Cutora sharp editorial form design template (single-file HTML/CSS/JS)."
+  },
+  {
+    "name": "form-peregrine",
+    "title": "Peregrine",
+    "category": "Forms & UI",
+    "tags": [
+      "Minimal"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -90,
+    "repoUrl": "https://github.com/arenredd-web-vault/form-peregrine",
+    "description": "Peregrine clean high-craft application form design template (single-file HTML/CSS/JS)."
+  },
+  {
+    "name": "form-echoid",
+    "title": "Echoid",
+    "category": "Forms & UI",
+    "tags": [
+      "Minimal"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -89,
+    "repoUrl": "https://github.com/arenredd-web-vault/form-echoid",
+    "description": "Echoid expressive modern form design template (single-file HTML/CSS/JS)."
+  },
+  {
+    "name": "form-velvetwave",
+    "title": "Velvetwave",
+    "category": "Forms & UI",
+    "tags": [
+      "Scroll Animation"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -88,
+    "repoUrl": "https://github.com/arenredd-web-vault/form-velvetwave",
+    "description": "Velvetwave fluid gradient form design template (single-file HTML/CSS/JS)."
+  },
+  {
+    "name": "form-aurai",
+    "title": "Aurai",
+    "category": "Forms & UI",
+    "tags": [
+      "Minimal"
+    ],
+    "stack": "HTML \u00b7 CSS \u00b7 JS",
+    "featured": true,
+    "order": -87,
+    "repoUrl": "https://github.com/arenredd-web-vault/form-aurai",
+    "description": "Aurai minimal atmospheric form design template (single-file HTML/CSS/JS)."
+  },
+  {
     "name": "portfolio-visual-archive-faruq",
     "title": "Faruq Visual Archive",
     "category": "Portfolios",
