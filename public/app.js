@@ -121,16 +121,18 @@
           : '';
         const previewSrc = `./previews/${encodeURIComponent(item.name)}.mp4`;
         const posterSrc = `./posters/${encodeURIComponent(item.name)}.jpg`;
+        const primaryUrl = item.liveUrl || item.repoUrl;
+        const repoBtn = `<button class="card-repo-pill" type="button" data-repo="${escapeHtml(item.repoUrl)}" aria-label="Open GitHub repo for ${escapeHtml(item.title)}">Repo ↗</button>`;
         const liveBtn = item.liveUrl
-          ? `<button class="card-live-pill" type="button" data-live="${escapeHtml(item.liveUrl)}" aria-label="Open live demo of ${escapeHtml(item.title)}">Live ↗</button>`
+          ? `<span class="card-live-pill">Live ↗</span>`
           : '';
         return `
           <a
             class="card"
-            href="${escapeHtml(item.repoUrl)}"
+            href="${escapeHtml(primaryUrl)}"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="${escapeHtml(item.title)} — ${escapeHtml(item.category)} (opens GitHub repository)"
+            aria-label="${escapeHtml(item.title)} — ${escapeHtml(item.category)} (${item.liveUrl ? 'opens live site' : 'opens GitHub repository'})"
             title="${escapeHtml(item.description || item.title)}"
           >
             <div class="card-media">
@@ -146,7 +148,7 @@
               ></video>
               ${badge}
               <span class="card-play-dot" aria-hidden="true"></span>
-              <span class="card-actions-row">${liveBtn}<span class="card-hover-pill">Repo ↗</span></span>
+              <span class="card-actions-row">${liveBtn}${repoBtn}</span>
             </div>
             <div class="card-meta">
               <span class="card-title">${escapeHtml(item.title)}</span>
@@ -245,11 +247,11 @@
   }
 
   gridEl.addEventListener('click', (e) => {
-    const liveBtn = e.target.closest('.card-live-pill');
-    if (liveBtn) {
+    const repoBtn = e.target.closest('.card-repo-pill');
+    if (repoBtn) {
       e.preventDefault();
       e.stopPropagation();
-      const url = liveBtn.getAttribute('data-live');
+      const url = repoBtn.getAttribute('data-repo');
       if (url) window.open(url, '_blank', 'noopener,noreferrer');
     }
   });

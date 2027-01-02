@@ -641,6 +641,7 @@ button {
 }
 
 .card-hover-pill,
+.card-repo-pill,
 .card-live-pill {
   display: inline-flex;
   align-items: center;
@@ -653,9 +654,16 @@ button {
   backdrop-filter: blur(10px);
 }
 
-.card-hover-pill {
+.card-hover-pill,
+.card-repo-pill {
   background: rgba(10, 10, 14, 0.82);
   color: #fff;
+  cursor: pointer;
+}
+
+.card-repo-pill:hover {
+  background: rgba(24, 24, 34, 0.96);
+  border-color: rgba(255, 255, 255, 0.35);
 }
 
 .card-live-pill {
